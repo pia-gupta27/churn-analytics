@@ -1,0 +1,1001 @@
+﻿transcript,sentiment,competitor,intent,churn
+5 baar remote badla par functionality same hi hai.,Frustrated,No,dth_remote,1
+5G active hai par data speed 1 Mbps hai. Mujhe switch karna padega.,Frustrated,Jio,5g_complaints,1
+"5G coverage ka sirf advertisement hai, ground pe kuch nahi.",Frustrated,No,5g_complaints,1
+"5G enable kiya hai lekin speed toh 4G se bhi slow aa rahi hai, kya problem hai?",Angry,No,5g_complaints,1
+"5G ka naam hai sirf, speed toh 3G se bhi slow hai, ab VI pe jaunga.",Frustrated,Vi,5g_complaints,1
+5G ka sim diya par network 2G jaisa hai. Fake promise tha pura.,Angry,No,5g_complaints,1
+"5G ke liye sim lena hai, kya area me support hai?",Neutral,No,5g_acquisition,0
+5G ke naam pe data speed 1 Mbps se bhi kam hai. Soch raha hoon Jio le loon.,Angry,Jio,5g_complaints,1
+"5G ke naam pe sirf advertisement milti hai, asli speed to 3G se bhi slow hai.",Frustrated,No,5g_complaints,1
+5G network on karke bhi speed ekdum bakwaas aa rahi hai. Main soch raha hoon Jio join kar loon.,Frustrated,Jio,5g_complaints,1
+"5G sim upgrade ke baad call hi nahi jaa raha, bekar service.",Angry,No,5g_complaints,1
+"5G sim upgrade ke liye 3 baar store gaya, har baar new document mangte hain.",Frustrated,No,5g_acquisition,1
+"Aapki internet service kaafi reliable lagi mujhe. Kabhi koi major issue nahi aaya, isliye main abhi yahi use kar raha hoon. Agar ye fix ho jaye to main zaroor aapki service use karna continue karunga",Happy,No,internet_issues,0
+"Aapki service usually acchi hoti hai, par abhi ek issue face kar raha hoon. Customer care se connect nahi ho pa raha hoon, urgent baat karni hai.",Frustrated,No,customer_care,0
+"Ab to hadd ho gayi, seriously switch karne ka mann bana liya hai. 5G ka to naam hai sirf, speed to 3G se bhi slow milti hai. Shayad BSNL sahi hoga.",Angry,BSNL,5g_complaints,1
+Airtel ka data itna slow hai ki ek email bhejne me 10 minute lag gaye. Jio switch karna padega.,Frustrated,Jio,internet_issues,1
+"Airtel ka network bahut weak hai mere area mein, na call properly lagti hai na internet chalta hai.",Confused,No,network_issues,1
+Airtel me baar baar data loan lene ki zarurat padti hai. Balance jaldi khatam ho jata hai.,Frustrated,No,data_loan,1
+"Airtel se 5G sim liya, par data on karte hi no signal. Bahut galti kar di.",Angry,No,5g_complaints,1
+"App ki language mujhe Hindi mein change karni hai, kaise karoon?",Confused,No,change_language,0
+App me complaint track hi nahi hoti. Pehle resolve karo tabhi renew karunga.,Angry,No,track_status,1
+"App me complaint track nahi ho rahi, status dikh hi nahi raha.",Frustrated,No,track_status,1
+App me koi bhi recharge offer dikhayi nahi de raha. Frustrated ho gaya hoon.,Angry,No,recharge_bestpacks,1
+App me recharge history missing hai. Kya main fraud ka shikaar hua hoon?,Confused,No,transaction_history,1
+App me recharge history nahi dikh rahi. Help please.,Confused,No,transaction_history,0
+"Balance khatam ho gaya, kya temporary data mil sakta hai?",Angry,No,data_loan,0
+"Bas ek choti problem solve karwa dijiye. Call quality thodi down hai, awaaz proper nahi aa rahi.",Neutral,No,voice_issues,0
+"Bhai, maine itni complaints ki hain internet related, lekin ek bhi solve nahi hui. Har baar wahi issue repeat ho raha hai. Main seriously soch raha hoon ki doosri service le loon. Jio join karlun.",Frustrated,Jio,internet_issues,1
+"Broadband bar bar disconnect ho raha hai, kaafi dikkat aa rahi hai kaam karne mein.",Angry,No,broadband_issues,1
+"Broadband bar bar disconnect ho raha hai, kaafi dikkat aa rahi hai kaam karne mein. Main seriously soch raha hoon ki Jio mein switch kar loon.",Confused,Jio,broadband_issues,1
+"Broadband ke liye 3 baar complaint ki, har baar new ticket generate karte hain.",Frustrated,No,broadband_issues,1
+"Broadband shifting delay ho gaya, ab naya provider lena padega.",Frustrated,Jio,shift,1
+"Broadband shifting ke liye request diya, par koi call nahi aaya.",Frustrated,No,shift,1
+"Broadband speed thoda unstable hai, support bhejiye.",Neutral,No,broadband_issues,0
+Broadband teen din se dead pada hai. Technician aane ka naam nahi le raha. Jio lena padega.,Angry,Jio,broadband_issues,1
+Call connect toh ho rahi hai lekin awaaz clear nahi hai.,Happy,No,voice_issues,0
+Call drop har baar hota hai jab important kaam hota hai. Bahut hi bekaar service.,Frustrated,No,voice_issues,1
+"Call drop ho rahi hai baar baar, kindly check the issue.",Confused,No,voice_issues,0
+"Call drop itna zyada ho gaya hai, kaise kaam karoon main?",Angry,No,voice_issues,1
+Call karne par dusri taraf awaaz hi nahi aati. Kya mazak bana rakha hai service ka?,Angry,No,voice_issues,1
+Call karte hi message aata hai ki number busy hai jabki saamne wala free hota hai.,Angry,No,voice_issues,1
+Call karte waqt baar baar disconnect ho raha hai. VI try karne ka soch raha hoon.,Angry,Vi,network_issues,1
+Call karte waqt dusri party ka awaaz cut ho jata hai baar baar.,Angry,No,voice_issues,1
+"Call quality bilkul kharab ho gayi hai, background noise aur lag hota hai.",Frustrated,No,voice_issues,1
+"Call quality itni bekaar hai, customer se baat bhi nahi ho pati.",Angry,No,voice_issues,1
+Call records chahiye the lekin app crash ho ja rahi hai baar baar. Service standard nahi hai.,Frustrated,No,want_call_records,1
+"Call records ke liye 3 baar bola, ab BSNL better lag raha.",Angry,BSNL,want_call_records,1
+"Channel add kiya tha par aaj tak nahi chalu hua, Airtel DTH bekar hai.",Frustrated,No,add_remove_channels,1
+Channel pack change karne gaya to baar baar OTP nahi aata.,Frustrated,No,add_remove_channels,1
+"Channel pack ka update nahi mil raha, main Airtel DTH chod raha hoon.",Frustrated,No,add_remove_channels,1
+Channels automatically gayab ho gaye TV se. Kya Airtel sirf paisa hi leta hai?,Angry,No,unable_to_view_channels,1
+"Complaint file ki thi, status aaj tak nahi mila.",Frustrated,No,track_status,1
+"Complaint kiya 5 din pehle, abhi tak response nahi aaya. Switch karna padega.",Angry,No,track_status,1
+Complaint register kiya tha lekin solution kab milega ye pata nahi.,Frustrated,No,track_status,1
+Complaint status track nahi ho pa raha. Ticket number bhi invalid dikha raha.,Confused,No,track_status,1
+Current recharge ka status aur expiry date chahiye.,Frustrated,No,data_account_validity,0
+Customer care ko call karne ki koshish kar raha hoon par koi uthata hi nahi.,Angry,No,customer_care,1
+Customer care par call hold me daal kar disconnect kar dete hain.,Angry,No,customer_care,1
+"Customer care se baat karni hai urgent issue hai, lekin automated system hi chalta rehta hai. Main seriously soch raha hoon ki koi aur service provider dhundh lun.",Frustrated,Other,customer_care,1
+"Customer care se baat karni hai, lekin automated system hi chalta rehta hai.",Happy,No,customer_care,1
+"Customer care se connect hone me ghanto lag jaate hain, Airtel se better kuch bhi hoga.",Angry,No,customer_care,1
+"Customer care sirf wait karwata hai, koi solution nahi deta.",Angry,No,customer_care,1
+"Data loan ke liye request bhejna hai, process batao.",Happy,No,data_loan,0
+"Data loan ke liye request diya par kuch nahi hua, ab switch karna padega.",Frustrated,No,data_loan,1
+"Data validity khatam ho gayi bina kisi alert ke, kaun le risk Airtel ke saath?",Confused,No,data_account_validity,1
+"DTH channels baar baar gayab ho jaate hain, agent bhi help nahi karta.",Angry,No,unable_to_view_channels,1
+DTH ka pack active hai fir bhi Star Plus dikh nahi raha. Kya tamasha hai ye?,Frustrated,No,add_remove_channels,1
+"DTH ka remote kaam nahi kar raha, bahut baar battery change kar liya fir bhi same problem.",Angry,No,dth_remote,0
+"DTH ke channels blink karte hain, technician fix nahi karta.",Angry,No,unable_to_view_channels,1
+DTH me regional channels missing hain. JioTV better lag raha hai ab.,Frustrated,Jio,add_remove_channels,1
+DTH remote itna slow respond karta hai ki channel change karte waqt lag hota hai.,Frustrated,No,dth_remote,1
+"DTH remote ka issue pichle 2 hafte se unresolved hai, Airtel bekaar hai.",Frustrated,No,dth_remote,1
+"Ghar pe wifi dead hai, technician 5 din se nahi aaya. BSNL try karna padega.",Angry,BSNL,broadband_issues,1
+Ghar shift hua hai aur broadband 6 din se inactive hai. VI broadband better lag raha hai.,Angry,Vi,shift,1
+Ghar shift kiya aur broadband abhi tak activate nahi hua. Complaint bhi ki par koi update nahi.,Angry,No,shift,1
+Har baar app pe complaint karne ke baad bhi koi revert nahi aata. Frustrated ho gaya hoon.,Frustrated,No,customer_care,1
+Har baar channel change karne pe extra charge lagta hai.,Frustrated,No,add_remove_channels,1
+Har baar complaint karne ke baad agent se baat nahi hoti. Bahut disappointment hai.,Angry,No,customer_care,1
+Har baar data pack expire hone ke baad auto-renewal nahi hota. Badi dikkat hai.,Frustrated,No,recharge_datapacks,1
+Har baar language change karta hoon par wapas Hindi ho jata hai.,Frustrated,No,change_language,1
+"Har baar recharge karte hi channel missing ho jaate hain, pak gaya hoon.",Angry,No,unable_to_view_channels,1
+Har baar recharge offer search karta hoon par relevant pack nahi milta.,Frustrated,No,recharge_bestpacks,1
+"Har hafte same issue hota hai, ab aur bardasht nahi. VI shift karne ka time aa gaya.",Angry,Vi,network_issues,1
+"Har jagah pe no network aa raha hai, kaam hi nahi ho pata.",Frustrated,No,network_issues,1
+"Hello Airtel team, ek chhoti si dikkat aa rahi hai. Internet kabhi chalta hai kabhi nahi, please check kijiyega.",Neutral,No,internet_issues,0
+"Hello Airtel team, mujhe complaint status track karna hai.",Neutral,No,track_status,0
+"Hello ji, aap kaise ho?  Bas chhota issue hai, jaldi solution mil jaye toh sahi rahega.",Angry,No,greetings,0
+"Hello, mujhe aaj ke recharge ki details chahiye. Plan kya active hai?",Neutral,No,data_account_validity,0
+"Hi, mujhe latest recharge offers ke baare me bataye.",Happy,No,recharge_bestpacks,0
+Incoming calls receive nahi ho rahi. Network bilkul bekaar ho gaya hai.,Angry,No,network_issues,1
+"Internet aur voice ka combo problem hai, bahut tang aa gaya hoon.",Frustrated,No,network_issues,1
+"Internet issue ke liye complaint ki thi, ab tak resolution nahi mila.",Frustrated,No,internet_issues,1
+Internet itna slow hai ki basic browsing bhi nahi ho pa rahi. VI ka try karunga.,Frustrated,Vi,internet_issues,1
+Internet ka signal fluctuation har din hota hai. Ab aur bardasht nahi.,Angry,No,internet_issues,1
+"Internet ke bina kaam nahi chalta, Airtel fail ho gaya.",Angry,Vi,internet_issues,1
+"Internet roz sham ko slow ho jata hai, ye service bardasht nahi.",Frustrated,No,internet_issues,1
+Internet slow chal raha hai subah se. Please thoda jaldi theek kar do.,Frustrated,No,internet_issues,0
+"Internet slow hai, complaint karne par koi revert nahi aata.",Frustrated,No,internet_issues,1
+"Internet speed har waqt fluctuate karta hai, customer care kuch nahi karta.",Angry,No,internet_issues,1
+"Internet speed itni slow hai ki YouTube tak nahi chalta, basic browsing bhi mushkil se hoti.",Happy,No,internet_issues,1
+"Internet speed promised 100 Mbps, actual 2 Mbps mil raha hai.",Frustrated,No,broadband_issues,1
+"Internet thoda slow chal raha hai, kuch solution hai?",Neutral,No,internet_issues,0
+Itna ghatiya service ho gaya hai ab ki soch raha hoon number hi port karwa loon. Network to bilkul bhi nahi aa raha. Na call lagti hai na internet chalta hai. Shayad Jio me switch karna hi sahi hoga.,Angry,Jio,network_issues,1
+"Jab se 5G liya hai, internet aur slow ho gaya hai. Switching to BSNL.",Angry,BSNL,5g_complaints,1
+"Kaunsa plan active hai abhi, details send karo.",Frustrated,No,data_account_validity,0
+"Kya koi naya recharge offer hai 300 ke aas paas ka? Daily data wala pack chahiye.  Bas chhota issue hai, jaldi solution mil jaye toh sahi rahega.",Angry,No,recharge_bestpacks,0
+Kya mere area mein 5G available hai? Mujhe 5G sim lena hai.,Neutral,No,5g_acquisition,0
+Language change option kaam nahi karta app me.,Confused,No,change_language,1
+"Last recharge ka status hi nahi mil raha, app me kuch dikh nahi raha.",Confused,No,transaction_history,1
+"Last recharge kab hua tha aur kitna ka tha, ye information chahiye.",Angry,No,transaction_history,0
+"Live representative se baat karni thi, option nahi mil raha.",Neutral,No,customer_care,0
+"Main apna ghar shift kar raha hoon, broadband connection bhi shift karwana hai.",Angry,No,shift,0
+Main bahut pareshaan ho chuka hoon Airtel se. Customer care se baat karna mushkil hi nahi namumkin ho gaya hai.,Angry,No,customer_care,1
+"Main call karta hoon toh ya toh lagti nahi ya awaaz ekdum toot ke aati hai, bahut problem ho rahi hai.  Jaldi solution do varna mai koi aur service provider dhundh lunga.",Happy,No,voice_issues,1
+Main chahta hoon ki problem jaldi se resolve ho jaye. 5G on hai but speed expected level par nahi mil rahi.,Confused,No,5g_complaints,0
+"Maine 249 ka recharge kiya, confirm karo active hua ya nahi.",Frustrated,No,recharge_issues,0
+"Maine ek complaint file ki thi 2 din pehle, uska status chahiye mujhe.  Bas chhota issue hai, jaldi solution mil jaye toh sahi rahega.",Angry,No,track_status,0
+"Maine recharge kiya tha lekin abhi tak services active nahi hui hain, please check karo. Main seriously soch raha hoon ki Vi mein switch kar loon.",Frustrated,Vi,recharge_issues,1
+"Mera data khatam ho gaya hai aur abhi recharge possible nahi hai, kya koi data loan mil sakta hai?  ",Happy,No,data_loan,0
+"Mera TV channels black ho gaye hain, 3 baar call kiya koi solution nahi. Service se pareshan ho gaya hoon.",Frustrated,No,unable_to_view_channels,1
+Mere area mein 5G kab aayega? 5G sim chahiye par yahan available nahi hai.,Frustrated,No,5g_acquisition,0
+Mic ya speaker ka issue toh nahi? Voice properly nahi aa rahi.,Frustrated,No,voice_issues,0
+"Mujhe aapki service se bahut problem ho rahi hai. Kabhi network chala jata hai, kabhi billing extra aa jati hai. Aise kaise chalega? Main naya provider dekh raha hoon. Jio mein shift hone ka soch rha.",Frustrated,Jio,network_issues,1
+"Mujhe apne number ke baare mein ek alag enquiry karni thi, app mein option nahi mil raha.",Frustrated,No,intent_not_supported,0
+"Mujhe apne plan ki validity check karni hai, current pack ka detail bhi chahiye.",Frustrated,No,data_account_validity,0
+Mujhe call records chahiye par Airtel ka system hi down hai.,Frustrated,No,want_call_records,1
+"Mujhe customer support kaafi helpful laga. Jab bhi call karta hoon, jaldi response milta hai. Ye mujhe accha laga. Bas jaldi se Zee news add karva do.",Happy,No,add_remove_channels,0
+Mujhe ek 1.5GB per day ka plan batao please.,Neutral,No,recharge_bestpacks,0
+"Mujhe ek agent se baat karni hai, help chaiye turant.",Neutral,No,customer_care,0
+Mujhe ek data top-up chahiye urgent. Konsa best rahega?,Neutral,No,recharge_datapacks,0
+"Mujhe ek naya DTH connection chahiye, kya plans available hain? ",Frustrated,No,dth_connection_required,0
+Mujhe ek naye DTH connection ke options chahiye. Available packs kya hain?,Happy,No,dth_connection_required,0
+"Mujhe Hindi me baat karni hai, language kaise change karun?",Neutral,No,change_language,0
+"Mujhe Jio me migrate karna hai, Airtel ka service zero ho gaya hai.",Angry,Jio,network_issues,1
+"Mujhe news add-on pack chahiye, suggest karo.",Happy,No,add_remove_channels,0
+"Mujhe pichle 1 mahine ke call records chahiye apne number ke, please help.  Bas chhota issue hai, jaldi solution mil jaye toh sahi rahega.",Confused,No,want_call_records,0
+"Mujhe sirf data top-up chahiye, 1GB ya 2GB ka pack suggest karo please. ",Frustrated,No,recharge_datapacks,0
+"Mujhe Star Plus add karwana hai aur Aaj Tak remove karna hai DTH se.  Bas chhota issue hai, jaldi solve karo.",Frustrated,No,add_remove_channels,0
+Mujhe turant call records chahiye. Online bhi access nahi ho raha.,Frustrated,No,want_call_records,1
+Naya DTH connection lena tha par Airtel se toh koi response hi nahi aata.,Angry,No,dth_connection_required,1
+"Network bilkul bhi kaam nahi kar raha, mai Jio switch karne ka soch raha hoon.",Frustrated,Jio,network_issues,1
+"Network kaafi unstable hai, please check karke thik karo.",Angry,No,network_issues,0
+"Pichle 10 din se broadband down hai, technician aata hi nahi, shift kar raha hoon.",Angry,Jio,broadband_issues,1
+Pichle 5 din se voice call pe dusri party ki awaaz nahi sunai deti. Ye kya service hai?,Angry,No,voice_issues,1
+"Plan ka recharge show nahi ho raha, airtel app waste hai.",Confused,No,transaction_history,1
+Plan ka validity aur usage dikh nahi raha app me. Abhi turant solution chahiye.,Angry,No,data_account_validity,1
+Plan ka validity check karwana hai mujhe.,Happy,No,data_account_validity,0
+Plan valid dikhata hai par SMS nahi jaa rahe. Ye kya problem hai?,Confused,No,network_issues,1
+Please call records bhejna for last 5 days. Kaise milega?,Neutral,No,want_call_records,0
+Please customer care se jodne ka process batao. Mai bahut pareshan hu.,Frustrated,No,customer_care,1
+Prepaid mein ache data plans kya hain aaj ke date mein?,Happy,No,recharge_bestpacks,0
+Recharge amount deduct ho gaya par validity show nahi ho rahi.,Happy,No,recharge_issues,0
+"Recharge details SMS se nahi aayi, support se bhi contact nahi ho pa raha.",Angry,No,recharge_issues,1
+Recharge history check karni hai pichle 2 mahine ki.,Happy,No,transaction_history,0
+"Recharge karne ke baad bhi calling service band hai, Airtel se tang aa gaya hoon.",Angry,No,recharge_issues,1
+Recharge karne ke baad bhi incoming band hai. Airtel ka support zero hai.,Angry,No,recharge_issues,1
+Recharge karne ke baad SMS nahi aa rahe. Kya setting me kuch change hua hai?,Confused,No,network_issues,0
+"Recharge ke baad bhi data pack activate nahi hua, mai VI switch kar raha hoon.",Frustrated,Vi,recharge_datapacks,1
+"Recharge ke baad pack details SMS se nahi aayi, aur app crash ho gaya.",Confused,No,transaction_history,1
+Recharge ke baad service start nahi hui aur customer care se koi jawab nahi. Frustrated ho gaya hoon.,Frustrated,No,recharge_issues,1
+Recharge ke turant baad outgoing band ho gaya. Call bhi nahi lag rahi customer care pe.,Angry,No,recharge_issues,1
+"Recharge kiya par validity sirf 20 din ki dikh rahi hai, support se koi madad nahi mil rahi.",Frustrated,No,recharge_issues,1
+"Recharge offer misleading tha, paisa gaya aur service nahi mila.",Angry,No,recharge_issues,1
+"Recharge plan ka clarity hi nahi, baar baar agent se baat karni padti hai.",Angry,No,recharge_bestpacks,1
+Recharge time pe karta hoon phir bhi balance issue hota hai. Customer care bhi kuch help nahi karta. Mujhe ab doosri company join karni padegi. Mujhe ek baar fir confirm karna hai ki aap isko fix kar sakte hain ya nahi? ,Frustrated,Other,recharge_issues,1
+Recharge toh kiya hai par service start nahi hui abhi tak.,Angry,No,recharge_issues,0
+"Remote baar baar kharab ho raha hai, technician bhi time pe nahi aata.",Angry,No,dth_remote,1
+Remote change kar diya lekin naye remote me bhi kuch buttons kaam nahi kar rahe.,Frustrated,No,dth_remote,1
+"Remote se channel change nahi hota. Pehle bhi complaint ki thi, ab switch kar raha hoon.",Angry,No,dth_remote,1
+Remote teen baar replace kiya phir bhi channels nahi change ho rahe. Airtel DTH se behtar kuch bhi hoga.,Frustrated,No,dth_remote,1
+"Remote work nahi kar raha, aur Airtel technician busy hamesha.",Angry,No,dth_remote,1
+Roz ka problem ban gaya hai yeh. Call karne jao to ya to lagta hi nahi ya awaaz itni cut hoti hai ki kuch samajh nahi aata.,Angry,No,voice_issues,1
+Service itni bekaar ho gayi hai ki soch raha hoon BSNL me chale jaun. Internet itna slow hai ki simple WhatsApp message bhi nahi ja raha.,Frustrated,BSNL,internet_issues,1
+Shift hone ke baad technician aya hi nahi broadband lagane. Ye kaisi service hai?,Angry,No,shift,1
+"Signal weak aa raha hai, baar baar call drop ho raha hai.",Confused,No,network_issues,0
+Sim port karwana hai kyunki mujhe har jagah no service dikh raha hai.,Frustrated,Vi,network_issues,1
+"Sim port request diya hai, Airtel se pareshan ho gaya hoon.",Angry,Jio,network_issues,1
+"SMS service 3 din se band hai, aur koi solution nahi mil raha.",Angry,No,voice_issues,1
+"Speed pe dikkat aa rahi hai, ek baar check karo aur batao.",Frustrated,No,internet_issues,0
+"Speed pe dikkat aa rahi hai, ek baar connection check karo.",Neutral,No,internet_issues,0
+Star Sports add karwana hai DTH me. Guide kar dijiye.,Neutral,No,add_remove_channels,0
+Support team se baat karna impossible hai. Har baar ek naya agent milta hai jo problem samajhta hi nahi. Main BSNL company ke saath jaana better samajhta hoon. ,Angry,BSNL,customer_care,1
+"Technician ka number bhi switched off hai, kaise mile help?",Frustrated,No,customer_care,1
+"Technician ko call kiya to phone nahi uthaya, service ka standard gir gaya hai. Wifi mein kab se issue aa rha.",Frustrated,No,broadband_issues,1
+Teen din ho gaye recharge kiya aur ab tak services active nahi hui.,Angry,No,recharge_issues,1
+Teen din se internet nahi chal raha aur koi resolution nahi mila. Airtel se thak chuka hoon.,Angry,No,internet_issues,1
+"Thoda disturbance aa raha hai call pe, help karo please.",Confused,No,voice_issues,0
+"Thoda emergency data chaiye, kya data loan milega?",Frustrated,No,data_loan,0
+"Thoda help chahiye tha regarding service. Network weak hai ghar ke andar, baar baar call drop ho raha hai.",Confused,No,network_issues,0
+"Thoda network issue chal raha hai, urgent kaam pending hai. Jaldi solution do.",Confused,No,network_issues,0
+"Top-up chahiye sirf data ke liye, best option kya hai?",Frustrated,No,recharge_datapacks,0
+"TV pe kuch channels dikh nahi rahe, error code aa raha hai screen pe.",Frustrated,No,unable_to_view_channels,0
+TV pe kuch channels nahi dikh rahe. Kya signal ka issue hai kya?,Confused,No,unable_to_view_channels,0
+Validity 28 din ki thi par 24 din me hi pack expire ho gaya.,Angry,No,data_account_validity,1
+"Validity samajh nahi aayi, recharge hua ya nahi ye bhi unclear hai.",Confused,No,data_account_validity,1
+VI ka network ab behtar lagta hai. Airtel ke saath aur nahi.,Angry,Vi,network_issues,1
+"Voice aur internet dono kaam nahi kar rahe, kya Airtel sirf naam ka hai?",Angry,No,network_issues,1
+Voice call par echo aata hai. Pehle ye problem nahi thi.,Confused,No,voice_issues,1
+Voice calls pe baar baar noise aata hai aur call drop hoti hai. VI use karne ka plan hai.,Frustrated,Vi,voice_issues,1
+"Voice ka issue baar baar aa raha, kaise kaam chalega?",Angry,No,voice_issues,1
+"Wifi bar bar disconnect ho raha hai, aur koi solution nahi mil raha. Main soch raha doosri company ke paas jaun",Angry,Other,broadband_issues,1
+Wifi connectivity weak hai poore ghar me. Extender ka bhi koi fayda nahi.,Frustrated,No,broadband_issues,1
+"Ye third time hai jab meri netwok service bina kisi wajah ke band ho gayi. Ab aur bardasht nahi, main doosri service provider se baat kar raha hoon. ",Frustrated,Other,network_issues,1
+"Mera internet kaafi slow chal raha hai, thoda jaldi check kara do please.",Frustrated,No,internet_issues,0
+"Voice call connect hone me thoda time lag raha hai, help chahiye.",Confused,No,voice_issues,0
+Main apne current recharge ka validity check karna chahta hoon.,Neutral,No,data_account_validity,0
+Kya mujhe abhi ke data pack me kuch aur data add karne ka option hai?,Confused,No,recharge_datapacks,0
+"App me recharge ka option show nahi ho raha, please assist.",Confused,No,recharge_issues,0
+"Customer care se jaldi baat ho jaaye toh acha rahega, urgent issue hai.",Frustrated,No,customer_care,0
+"5G sim upgrade chahiye, kya mera area eligible hai?",Neutral,No,5g_acquisition,0
+Apne broadband connection ka speed kaafi fluctuate kar raha hai.,Frustrated,No,broadband_issues,0
+"SMS nahi jaa raha hai, settings check karne ka option batao.",Confused,No,voice_issues,0
+Kya main apne DTH pack me Star Sports add kar sakta hoon?,Neutral,No,add_remove_channels,0
+"Hello, mujhe current recharge ke baare mein details chahiye.",Neutral,No,recharge_bestpacks,0
+"TV pe kuch channels missing hai, kindly technician bhej do.",Frustrated,No,unable_to_view_channels,0
+"App me transaction history sahi nahi dikh rahi, verify karna hai.",Confused,No,transaction_history,0
+"Hi, mujhe ek naya DTH connection lena hai.",Neutral,No,dth_connection_required,0
+"DTH remote properly kaam nahi kar raha, replace karwana hai.",Frustrated,No,dth_remote,0
+"Call records chahiye previous month ke liye, kaise milega?",Neutral,No,want_call_records,0
+"Language default Hindi hai, English me kaise change karu?",Confused,No,change_language,0
+"Broadband ka plan renew karna hai, kaunsa best offer hai?",Neutral,No,recharge_bestpacks,0
+Shifting ke baad broadband ka setup karwana hai.,Neutral,No,shift,0
+"Hello Airtel team, thanks for resolving my issue quickly.",Happy,No,greetings,0
+5G enable kar diya gaya kya mere area me?,Neutral,No,5g_acquisition,0
+Kya mujhe koi data loan mil sakta hai 1GB ka?,Confused,No,data_loan,0
+Main Star Plus channel ko remove karna chahta hoon.,Neutral,No,add_remove_channels,0
+Recharge plan of ₹299 kya provide karta hai?,Neutral,No,recharge_bestpacks,0
+Mera pehla recharge successful hua ya nahi check karwana hai.,Confused,No,transaction_history,0
+"DTH ke remote me volume kaam nahi kar raha, solution batao.",Frustrated,No,dth_remote,0
+Thanks Airtel for solving my last complaint within a day!,Happy,No,greetings,0
+Apni purani complaint ka status jaana hai.,Neutral,No,track_status,0
+"Hello, mujhe sirf data ka plan chahiye bina voice.",Neutral,No,recharge_datapacks,0
+Kya 1.5GB/day plan available hai abhi bhi ₹399 wale me?,Neutral,No,recharge_bestpacks,0
+Channel pack me Telugu channels add karna hai.,Neutral,No,add_remove_channels,0
+Remote ka power button hi kaam nahi kar raha.,Frustrated,No,dth_remote,0
+"DTH installation ke baad setup kaise hota hai, help karo.",Confused,No,dth_connection_required,0
+Kya call records pichle 2 mahine ke mil sakte hain?,Neutral,No,want_call_records,0
+Mujhe ek 3GB ka extra datapack activate karna hai.,Neutral,No,recharge_datapacks,0
+Data loan 2 din ke liye chahiye urgent kaam hai.,Confused,No,data_loan,0
+"Complaint ka reference number mil gaya, ab status chahiye.",Confused,No,track_status,0
+"Call drop ho raha hai par baar baar nahi, thoda fix karao.",Frustrated,No,voice_issues,0
+"Hello team, aapka response time kaafi acha tha.",Happy,No,greetings,0
+Main apne broadband connection ko shift karwana chahta hoon.,Neutral,No,shift,0
+Language change option dikh nahi raha app me.,Confused,No,change_language,0
+"SMS services slow chal rahi hai, quick fix chahiye.",Frustrated,No,voice_issues,0
+5G coverage map share kar dijiye please.,Neutral,No,5g_acquisition,0
+Recharge hone ke baad bhi data active nahi hua.,Confused,No,recharge_issues,0
+"Mera recharge ka plan expire hone wala hai, renewal ka option batao.",Neutral,No,data_account_validity,0
+Kya 100 channels ke free DTH pack ka detail milega?,Neutral,No,recharge_bestpacks,0
+"Mera broadband plan me kuch problem hai, slow speed mil rahi hai.",Frustrated,No,broadband_issues,0
+"Voice aur internet thoda unstable lag raha, par manageable hai.",Confused,No,network_issues,0
+"Plan ke validity ko le kar confusion hai, please explain.",Confused,No,data_account_validity,0
+"DTH me channel freeze ho raha hai, technician bhejna padega.",Frustrated,No,unable_to_view_channels,0
+"Mera net achanak band ho gaya hai, zara check kar do please.",Frustrated,No,internet_issues,0
+"Call quality thodi down hai aaj, koi solution hai?",Confused,No,voice_issues,0
+"5G ka sim lena hai, kya Airtel store pe milega?",Neutral,No,5g_acquisition,0
+"Internet speed slow ho rahi hai raat ko, thoda dekh lena.",Frustrated,No,internet_issues,0
+App me live agent se kaise connect karu?,Confused,No,customer_care,0
+Plan ki validity kab khatam ho rahi hai check karna hai.,Neutral,No,data_account_validity,0
+"Pichle recharge ka record chahiye, app me nahi mil raha.",Confused,No,transaction_history,0
+Mujhe ek naye DTH connection ki jarurat hai ghar pe.,Neutral,No,dth_connection_required,0
+"Remote properly respond nahi kar raha, kya karu?",Frustrated,No,dth_remote,0
+Sirf call records chahiye last 15 din ke.,Neutral,No,want_call_records,0
+Kya mujhe kuch data loan mil sakta hai 500MB ka?,Confused,No,data_loan,0
+Apne app me language ko Hindi se English me kaise badle?,Confused,No,change_language,0
+₹299 wale plan me kya kya included hai?,Neutral,No,recharge_bestpacks,0
+Mujhe 3GB ka extra data chahiye aaj ke liye.,Neutral,No,recharge_datapacks,0
+"Previous recharge ka date chahiye, kaise check hoga?",Confused,No,transaction_history,0
+"Mere wifi me lag aa raha hai, buffering ho rahi hai.",Frustrated,No,broadband_issues,0
+"Hello Airtel, aapka support kaafi helpful tha.",Happy,No,greetings,0
+Complaint ka track chahiye jo kal register hua tha.,Neutral,No,track_status,0
+Mujhe apne DTH pack me Zee Cinema add karna hai.,Neutral,No,add_remove_channels,0
+Shift hone ke baad broadband reconnect karwana hai.,Neutral,No,shift,0
+Recharge to ho gaya par service start nahi hui.,Confused,No,recharge_issues,0
+Remote ke buttons properly work nahi kar rahe.,Frustrated,No,dth_remote,0
+"Star Sports channel TV me nahi aa raha, help karo.",Frustrated,No,unable_to_view_channels,0
+1.5GB/day ka koi plan available hai kya abhi?,Neutral,No,recharge_bestpacks,0
+Pichle month ka call detail chahiye mujhe.,Neutral,No,want_call_records,0
+"Hello, mujhe best data pack recommend karo please.",Neutral,No,recharge_datapacks,0
+"Internet slow hai but urgent kaam hai, jaldi fix karo.",Frustrated,No,internet_issues,0
+"App me agent se baat nahi ho pa rahi, guide karo.",Confused,No,customer_care,0
+"5G upgrade ka process kya hai, mujhe karwana hai.",Neutral,No,5g_acquisition,0
+Plan details app me clearly show nahi ho rahe.,Confused,No,data_account_validity,0
+DTH me kuch regional channels add karna hai.,Neutral,No,add_remove_channels,0
+"DTH ke liye naya setup chahiye, shifting ho gayi hai.",Neutral,No,shift,0
+Recharge done dikh raha hai par validity change nahi hui.,Confused,No,recharge_issues,0
+"Thank you team, issue solve kar diya aapne.",Happy,No,greetings,0
+"Complaint register kiya tha, uska update chahiye.",Neutral,No,track_status,0
+"Broadband ka connection unstable hai, kindly dekho.",Frustrated,No,broadband_issues,0
+"Plan expire ho raha hai kal, naya recharge suggest karo.",Neutral,No,recharge_bestpacks,0
+Remote bilkul respond nahi kar raha TV ke sath.,Frustrated,No,dth_remote,0
+"Hello Airtel, recharge kar diya hai phir bhi net nahi chal raha.",Confused,No,recharge_issues,0
+SMS nahi jaa rahe par network full dikh raha hai.,Confused,No,voice_issues,0
+Main 5G ke benefits jaanna chahta hoon before upgrade.,Neutral,No,5g_acquisition,0
+3GB ka top-up plan activate kaise hota hai?,Neutral,No,recharge_datapacks,0
+"Last recharge ₹239 ka tha, validity check karni hai.",Neutral,No,transaction_history,0
+"Voice quality poor hai par manageable hai, bas fix kara do.",Confused,No,voice_issues,0
+DTH me volume control kaam nahi kar raha remote se.,Frustrated,No,dth_remote,0
+Ek new DTH connection chahiye doosre floor ke liye.,Neutral,No,dth_connection_required,0
+"Language English set karna hai, Hindi samajh nahi aati.",Confused,No,change_language,0
+Broadband plan ka renewal kaise hota hai?,Neutral,No,data_account_validity,0
+"Recharge karne ke baad bhi net off hai, app khol ke dekha.",Confused,No,recharge_issues,0
+Star Gold channel missing hai suddenly.,Confused,No,unable_to_view_channels,0
+Thank you Airtel for resolving it within few hours.,Happy,No,greetings,0
+Airtel ka internet din bhar thik se nahi chalta. Bahut bore ho gaya hoon. Jio join karne ka soch raha hoon.,Frustrated,Jio,internet_issues,1
+Itne saare complaints file kiye par koi response nahi mila. Ab aur bardasht nahi hota.,Angry,No,customer_care,1
+Ghar pe 5G signal hi nahi aata. Do teen baar troubleshoot bhi kar liya. Soch raha hoon VI le loon.,Frustrated,Vi,5g_complaints,1
+Main har baar call karta hoon to awaaz cut hoti hai. Airtel se thak gaya hoon.,Angry,No,voice_issues,1
+Network ka haal itna kharab hai ki ghar me ek bar signal nahi milta. BSNL better lag raha hai ab.,Frustrated,BSNL,network_issues,1
+Pichle mahine recharge kiya tha par abhi services band ho gayi hain. Ye kya system hai bhai?,Angry,No,recharge_issues,1
+Customer care se baat karna war se kam nahi hai. Line lagti hi nahi.,Frustrated,No,customer_care,1
+Data loan lene ki koshish kar raha hoon par har baar fail ho raha hai. System hi bekar hai.,Angry,No,data_loan,1
+Ghar shift kar diya par broadband ab tak active nahi hua. VI ka try karna padega.,Angry,Vi,shift,1
+"Remote kaam hi nahi kar raha, technician bula kar bhi theek nahi hua. Airtel DTH se better Jio hoga.",Frustrated,Jio,dth_remote,1
+Har baar recharge karne ke baad bhi plan activate nahi hota. Kya mazak hai ye?,Angry,No,recharge_issues,1
+"Channel dikh nahi rahe, aur koi solution bhi nahi mil raha. Bahut bekaar experience hai.",Frustrated,No,unable_to_view_channels,1
+Airtel broadband bas naam ka fast hai. Online meeting bhi drop ho jaati hai.,Angry,No,broadband_issues,1
+"Recharge history dekhna chah raha tha, par app hi crash ho ja rahi hai. Frustrated ho gaya hoon.",Frustrated,No,transaction_history,1
+"Pichhle 10 din se complaint register kiya hai, par abhi tak koi update nahi aaya. Service bekar hai.",Angry,No,track_status,1
+"Hello team, internet thoda slow chal raha hai. Please check kar lijiye.",Neutral,No,internet_issues,0
+"Call karte waqt halka noise aa raha hai, kindly look into this.",Confused,No,voice_issues,0
+Customer care ka IVR lamba hai. Jaldi se agent se baat karna hai.,Frustrated,No,customer_care,0
+"Plan ki validity check karni thi, current pack kya hai?",Neutral,No,data_account_validity,0
+Aapke recharge offers ke baare me janna tha. Kya 349 ka plan hai?,Happy,No,recharge_bestpacks,0
+"Mujhe 3GB ka datapack chahiye, please bata dijiye kaunsa lena hai.",Neutral,No,recharge_datapacks,0
+Recent recharge ki date chahiye thi. App me dikh nahi raha.,Confused,No,transaction_history,0
+Ghar shift kar raha hoon. Broadband shift ka process kya hai?,Neutral,No,shift,0
+"TV me kuch channels nahi aa rahe, signal ka issue lag raha hai.",Confused,No,unable_to_view_channels,0
+Sab TV add karna hai aur NDTV remove karna hai. Kaise karein?,Neutral,No,add_remove_channels,0
+Mujhe naya DTH connection lena hai. Kya available plans hain?,Happy,No,dth_connection_required,0
+Remote kaam nahi kar raha. Battery change kar chuka hoon.,Confused,No,dth_remote,0
+"Hi Airtel, recharge kar diya hai par services abhi tak start nahi hui.",Confused,No,recharge_issues,0
+"App me call record option dikh nahi raha, kaise check karu?",Neutral,No,want_call_records,0
+Language change karni hai app ki Hindi me. Option kaunsa hai?,Neutral,No,change_language,0
+"Internet thoda slow ho gaya hai, lekin overall Airtel kaafi accha perform karta hai.",Neutral,,internet_issues,0
+"Airtel ke plans Jio se better hain, mujhe bas data top-up chahiye.",Happy,Jio,recharge_datapacks,0
+"Call drops ho rahe hain kabhi kabhi, lekin support team responsive hai.",Frustrated,,voice_issues,0
+"Remote se channel change nahi ho raha, please help.",Confused,,dth_remote,0
+"Kal recharge kiya tha, lekin validity ab tak update nahi hui.",Confused,,recharge_issues,0
+"Airtel ka 5G ka experience mere area me acha hai, bas sim upgrade chahiye.",Neutral,,5g_acquisition,0
+"Plan ke details nahi mil rahe app me, batayein zara.",Confused,,data_account_validity,0
+Star Plus add karwana hai apne DTH pack me.,Neutral,,add_remove_channels,0
+"Airtel ka broadband Jio fiber se better chal raha hai, bas thoda speed improve ho jaye.",Neutral,Jio,broadband_issues,0
+"Last recharge ₹399 ka tha, uski details chahiye.",Confused,,transaction_history,0
+"DTH ke kuch channels kaam nahi kar rahe, please dekh lijiye.",Frustrated,,unable_to_view_channels,0
+Airtel me ek acha plan suggest karo 2GB per day ke liye.,Neutral,,recharge_bestpacks,0
+Kya aap mujhe call details bhej sakte ho last week ke?,Neutral,,want_call_records,0
+"Call quality thodi kharab hai, lekin mujhe Airtel pe bharosa hai.",Confused,,voice_issues,0
+"Internet speed slow ho jata hai raat me, please improve karo.",Frustrated,,internet_issues,0
+Naya recharge pack batao jo movies ke channels include karta ho.,Neutral,,recharge_bestpacks,0
+App me agent se baat karne ka option nahi dikh raha.,Confused,,customer_care,0
+"Thank you Airtel team, complaint ka response fast tha.",Happy,,greetings,0
+Remote ka power button work nahi kar raha.,Frustrated,,dth_remote,0
+"Internet abhi slow hai, but I like Airtel more than Vi.",Neutral,VI,internet_issues,0
+"Pichle recharge ka confirmation nahi aaya, check kar lijiye.",Confused,,recharge_issues,0
+Hindi language se English me switch karna hai.,Confused,,change_language,0
+TV me kuch channels black screen dikha rahe hain.,Confused,,unable_to_view_channels,0
+Call records chahiye last 7 din ke.,Neutral,,want_call_records,0
+"DTH remote response slow ho gaya hai, replace karwana padega kya?",Confused,,dth_remote,0
+Ek naye broadband connection ke liye details chahiye.,Neutral,,dth_connection_required,0
+Internet kabhi kabhi disconnect ho jata hai.,Frustrated,,internet_issues,0
+Track karna hai ki kal wali complaint ka kya status hai.,Neutral,,track_status,0
+Airtel ka 5G network mujhe Jio se zyada reliable laga.,Happy,Jio,5g_acquisition,0
+Kya aap 1.5GB/day ka plan suggest kar sakte ho 28 days ke liye?,Neutral,,recharge_bestpacks,0
+"Broadband ka router reset kar diya hai, fir bhi net nahi aa raha.",Frustrated,,broadband_issues,0
+Recharge hone ke baad bhi validity change nahi hui.,Confused,,recharge_issues,0
+DTH pack me Colors TV add karwana hai.,Neutral,,add_remove_channels,0
+Shift hone ke baad naya broadband installation kab hoga?,Neutral,,shift,0
+"Language automatic Hindi ho gayi hai, English chahiye.",Confused,,change_language,0
+"Airtel ka agent kaafi helpful tha, issue solve ho gaya.",Happy,,greetings,0
+Data loan milega kya ek din ke liye?,Confused,,data_loan,0
+"Recharge kar liya hai, par abhi bhi outgoing call block hai.",Confused,,voice_issues,0
+"Pichla recharge kab kiya tha yaad nahi, details chahiye.",Confused,,transaction_history,0
+DTH me regional language channels add karne hai.,Neutral,,add_remove_channels,0
+"TV ka Star Sports HD channel missing hai, please enable karo.",Frustrated,,unable_to_view_channels,0
+New plan activation ke baad service delay ho raha hai.,Confused,,recharge_issues,0
+Jio ke mukable Airtel customer care kaafi helpful hai.,Happy,Jio,customer_care,0
+Remote ka volume button kaam nahi kar raha.,Frustrated,,dth_remote,0
+Airtel fiber ka service Vi fiber se better hai.,Happy,VI,broadband_issues,0
+Recharge karne ke baad bhi SMS nahi jaa rahe.,Confused,,network_issues,0
+"5G sim chahiye, kaha se milega?",Neutral,,5g_acquisition,0
+Complaint ki update abhi tak nahi mili.,Confused,,track_status,0
+Naya DTH connection chahiye bedroom ke liye.,Neutral,,dth_connection_required,0
+"Thank you Airtel team, net speed improve ho gayi hai.",Happy,,greetings,0
+"Data speed thoda slow hai office hours me, lekin Airtel zyada reliable lagta hai mujhe.",Neutral,,internet_issues,0
+Vi ke mukable Airtel ka broadband mujhe zyada stable laga.,Happy,VI,broadband_issues,0
+"Remote ka mute button kaam nahi kar raha, help kijiye please.",Confused,,dth_remote,0
+"Jio ke recharge me issue aata tha, Airtel me ab tak sab smooth hai.",Happy,Jio,recharge_issues,0
+"Kal recharge kiya ₹299 ka, abhi validity confirm nahi hui.",Confused,,recharge_issues,0
+5G sim upgrade ke liye nearest store ka location bataiye.,Neutral,,5g_acquisition,0
+Airtel ke offers kaafi ache hote hain compared to Jio.,Happy,Jio,recharge_bestpacks,0
+"Kuch HD channels nahi aa rahe DTH me, check karo.",Frustrated,,unable_to_view_channels,0
+"Language setting galat ho gayi hai, English chahiye please.",Confused,,change_language,0
+"Data top-up chahiye urgently, 2GB wala pack chahiye.",Confused,,recharge_datapacks,0
+DTH remote ka sensor kaam nahi kar raha properly.,Frustrated,,dth_remote,0
+Complaint file ki thi par ab tak koi status nahi mila.,Confused,,track_status,0
+Kya mujhe last recharge date mil sakti hai please?,Neutral,,transaction_history,0
+Remote me kuch buttons response nahi de rahe.,Confused,,dth_remote,0
+Airtel ka service Vi ke mukable kaafi better hai abhi tak.,Happy,VI,broadband_issues,0
+"Voice clear nahi aati kabhi kabhi, lekin signal strong hai.",Confused,,voice_issues,0
+New plan activation ke baad bhi internet slow hai.,Frustrated,,internet_issues,0
+"Thank you for the support, recharge issue resolve ho gaya.",Happy,,greetings,0
+"TV channels thik se kaam nahi kar rahe, especially regional.",Frustrated,,unable_to_view_channels,0
+"Sim 5G support karta hai ya nahi, ye batayiye please.",Neutral,,5g_acquisition,0
+Airtel broadband me shifting ka process kya hai?,Neutral,,shift,0
+"Airtel ke customer care se fast response mila, appreciate that.",Happy,,greetings,0
+Data validity check karna hai apne current pack ka.,Neutral,,data_account_validity,0
+Airtel ka recharge confirmation nahi aaya SMS me.,Confused,,recharge_issues,0
+TV par kuch channels unavailable bata raha hai.,Confused,,unable_to_view_channels,0
+Shift hone ke baad DTH connection reconnect karwana hai.,Neutral,,shift,0
+"Jio me signal kam tha, Airtel abhi tak stable hai.",Happy,Jio,network_issues,0
+Call records chahiye ek week ke.,Neutral,,want_call_records,0
+Airtel thanks app se agent connect ka option nahi mil raha.,Confused,,customer_care,0
+Ek naye DTH connection ke liye price batayein.,Neutral,,dth_connection_required,0
+Internet kabhi kabhi auto disconnect ho jata hai.,Frustrated,,internet_issues,0
+"Recharge successful tha, lekin outgoing call enable nahi hai.",Confused,,voice_issues,0
+Mujhe ek 3GB ka top-up chahiye jaldi.,Neutral,,recharge_datapacks,0
+TV me Star Gold HD enable karna hai.,Neutral,,add_remove_channels,0
+Call quality kaafi acchi hai Airtel ki compared to Vi.,Happy,VI,voice_issues,0
+"Internet thoda slow hai, par customer care helpful tha.",Neutral,,internet_issues,0
+Mujhe naye recharge offers ke baare me batayein.,Neutral,,recharge_bestpacks,0
+Remote ka battery change karke bhi work nahi kar raha.,Confused,,dth_remote,0
+Mujhe broadband ke shifting ka status check karna hai.,Neutral,,track_status,0
+Complaint status ka update chahiye app se.,Confused,,track_status,0
+TV channels ka pack kaun sa best hoga bataiye.,Neutral,,recharge_bestpacks,0
+1.5GB/day ke liye koi monthly plan suggest kijiye.,Neutral,,recharge_bestpacks,0
+Airtel ka 5G performance kaafi acha hai Jio ke mukable.,Happy,Jio,5g_acquisition,0
+Star Plus aur Sony add karwana hai pack me.,Neutral,,add_remove_channels,0
+Internet ke liye data loan available hai kya?,Confused,,data_loan,0
+Sim ka 5G compatible hai ya nahi check kijiye.,Neutral,,5g_acquisition,0
+Incoming calls abhi bhi nahi aa rahi recharge ke baad.,Confused,,voice_issues,0
+"Thank you Airtel team, broadband speed improve ho gayi.",Happy,,greetings,0
+Mujhe kal ka recharge ka status chahiye.,Confused,,transaction_history,0
+Remote me select button properly kaam nahi kar raha.,Frustrated,,dth_remote,0
+Airtel ka recharge process kaafi fast aur convenient hai.,Happy,,recharge_issues,0
+"Broadband ka connection stable hai, bas ek baar disconnect hua kal.",Neutral,,broadband_issues,0
+Jio ke comparison me Airtel ka voice clarity better lagta hai.,Happy,Jio,voice_issues,0
+Call drop ho raha tha par restart ke baad sab thik ho gaya.,Confused,,voice_issues,0
+Data loan mil sakta hai kya ek din ke liye?,Neutral,,data_loan,0
+Regional language se English me change karna hai.,Confused,,change_language,0
+"Recharge kar diya ₹399 ka, pack active kab hoga?",Confused,,recharge_issues,0
+"TV channels me kuch missing hai, refresh signal karwa do.",Frustrated,,unable_to_view_channels,0
+"5G sim upgrade chahiye, nearest Airtel store ka address batao.",Neutral,,5g_acquisition,0
+"Voice issue solve ho gaya, thank you team.",Happy,,greetings,0
+Call history chahiye last 7 din ka.,Neutral,,want_call_records,0
+Mujhe ek naye DTH connection ka price list chahiye.,Neutral,,dth_connection_required,0
+Channel pack me Sony aur Zee add karna hai.,Neutral,,add_remove_channels,0
+Data validity kab tak hai meri current plan ki?,Neutral,,data_account_validity,0
+"DTH ka shifting process kya hai, city change kar raha hoon.",Confused,,shift,0
+Remote ka OK button kaam nahi kar raha.,Frustrated,,dth_remote,0
+Vi ke comparison me Airtel ka broadband better perform karta hai.,Happy,VI,broadband_issues,0
+"Complaint raise ki thi internet ke liye, abhi tak response nahi mila.",Confused,,track_status,0
+Last recharge date batayein please.,Neutral,,transaction_history,0
+"Airtel service mujhe reliable lagta hai, Jio me signal fluctuate hota hai.",Happy,Jio,network_issues,0
+Mujhe 3GB ka data top-up chahiye urgently.,Neutral,,recharge_datapacks,0
+Recharge ke baad outgoing call enable nahi ho raha.,Confused,,voice_issues,0
+Remote ka power button kabhi kabhi kaam nahi karta.,Confused,,dth_remote,0
+Thank you Airtel team for resolving my issue fast.,Happy,,greetings,0
+Star Sports HD add karna hai TV pack me.,Neutral,,add_remove_channels,0
+Internet slow ho raha hai bas evenings me.,Frustrated,,internet_issues,0
+Broadband ke installation ke baad speed kaafi acchi hai.,Happy,,broadband_issues,0
+Recharge confirmation SMS nahi aaya abhi tak.,Confused,,recharge_issues,0
+Language change karna hai Hindi se English me.,Confused,,change_language,0
+Airtel ke customer care se call jaldi connect ho gaya.,Happy,,customer_care,0
+Complaint ka tracking ID mil gaya par status nahi pata.,Confused,,track_status,0
+DTH shifting ke liye kya documents chahiye hote hain?,Neutral,,shift,0
+Airtel ka 5G Delhi me kaafi smooth chal raha hai.,Happy,,5g_acquisition,0
+"Vi ke recharge ke time issue aata tha, Airtel kaafi smooth hai.",Happy,VI,recharge_issues,0
+Call quality me kabhi kabhi thoda noise hota hai.,Confused,,voice_issues,0
+DTH ke naye plans ke options bataiye please.,Neutral,,recharge_bestpacks,0
+Remote me volume control abhi bhi kaam nahi kar raha.,Frustrated,,dth_remote,0
+Internet speed thoda low hai weekends par.,Confused,,internet_issues,0
+Mujhe abhi tak last recharge ka SMS nahi mila.,Confused,,transaction_history,0
+Data loan ka option mujhe Airtel app me nahi dikh raha.,Confused,,data_loan,0
+5G compatibility check karna hai mere handset me.,Neutral,,5g_acquisition,0
+Star Plus add karwana hai aur Aaj Tak hatawana hai.,Neutral,,add_remove_channels,0
+Airtel ke signal kaafi strong hai compared to Jio.,Happy,Jio,network_issues,0
+Recharge ke turant baad services active nahi hui.,Confused,,recharge_issues,0
+Voice issue solve ho gaya after network reset.,Happy,,voice_issues,0
+DTH remote ke liye replacement chahiye.,Confused,,dth_remote,0
+Broadband ka shifting status check karna hai.,Confused,,track_status,0
+Airtel se ab tak best service mili hai mujhe.,Happy,,greetings,0
+Remote ke buttons thik se respond nahi kar rahe.,Frustrated,,dth_remote,0
+Airtel recharge plans kaafi flexible hain.,Happy,,recharge_bestpacks,0
+"Internet kabhi disconnect ho jata hai, par thik ho jata hai jaldi.",Neutral,,internet_issues,0
+Recharge ke baad calling service activate hone me time lagta hai.,Confused,,recharge_issues,0
+"TV channels refresh kar do, kuch nahi dikh raha.",Frustrated,,unable_to_view_channels,0
+"Vi se Airtel shift kiya tha, ab tak sab acha chal raha hai.",Happy,VI,network_issues,0
+Star Bharat aur Sony SAB add karwana hai pack me.,Neutral,,add_remove_channels,0
+Remote ka infrared sensor lagta hai weak ho gaya hai.,Confused,,dth_remote,0
+"Internet ka daily quota finish ho gaya, top-up chahiye.",Neutral,,recharge_datapacks,0
+"Jio me baar baar complaint karni padti thi, Airtel better hai.",Happy,Jio,customer_care,0
+Last recharge ka proof chahiye PDF me.,Confused,,transaction_history,0
+Voice call me background noise aa raha tha.,Confused,,voice_issues,0
+"Airtel broadband installation same day ho gaya, great service.",Happy,,broadband_issues,0
+Airtel ka 5G speed kaafi impressive hai.,Happy,,5g_acquisition,0
+Customer care agent se quick help mili recharge issue ke liye.,Happy,,customer_care,0
+Internet speed achi hai par kabhi kabhi lag karta hai.,Neutral,,internet_issues,0
+Plan validity check karna hai ₹699 wale recharge ka.,Neutral,,data_account_validity,0
+"Remote ki keys sticky ho gayi hain, kya solution hai?",Confused,,dth_remote,0
+New data pack activate karna hai 2GB wala.,Neutral,,recharge_datapacks,0
+Airtel ke naye recharge offers kya hain abhi?,Neutral,,recharge_bestpacks,0
+Recharge successful hai par internet start nahi hua.,Confused,,recharge_issues,0
+Vi se switch karne ke baad internet performance better ho gaya.,Happy,VI,internet_issues,0
+"Hello Airtel team, need help with DTH remote pairing.",Confused,,dth_remote,0
+"Internet speed slow tha kal, lekin aaj kaafi fast hai.",Neutral,,internet_issues,0
+Airtel ka recharge reminder SMS time par aata hai.,Happy,,recharge_issues,0
+TV par Star Sports HD activate karwana hai match dekhne ke liye.,Neutral,,add_remove_channels,0
+Data balance check karna hai current plan ka.,Neutral,,data_account_validity,0
+"Voice clarity better hai Airtel me, Jio me disturbance hota tha.",Happy,Jio,voice_issues,0
+"DTH remote ka volume control fix ho gaya, thanks team.",Happy,,dth_remote,0
+"Mobile number port kiya tha Airtel me, now working fine.",Happy,VI,shift,0
+5G upgrade ke baad speed me kaafi difference hai.,Happy,,5g_acquisition,0
+"Mujhe current pack me daily data kitna hai, wo dekhna hai.",Neutral,,data_account_validity,0
+DTH ka monthly bill mujhe email kar dijiye.,Neutral,,transaction_history,0
+Airtel ke agent ne call kar ke sab clearly explain kiya.,Happy,,customer_care,0
+"Recharge plan ka benefits samajh nahi aaya, please explain.",Confused,,recharge_bestpacks,0
+"Channel list me Zee TV missing hai, add karwana hai.",Neutral,,add_remove_channels,0
+Vi se better customer support milta hai Airtel se.,Happy,VI,customer_care,0
+"Weekend pe internet thoda slow hota hai, baaki sab thik hai.",Confused,,internet_issues,0
+Remote ka sensor lagta hai weak ho gaya hai.,Frustrated,,dth_remote,0
+Calling problem solve ho gaya after resetting sim.,Happy,,voice_issues,0
+TV channels refresh karne ke baad sab sahi dikh raha hai.,Happy,,unable_to_view_channels,0
+Data loan option activate nahi ho raha app me.,Confused,,data_loan,0
+Airtel DTH shifting ka process seamless tha.,Happy,,shift,0
+Broadband installation fast aur hassle-free tha.,Happy,,broadband_issues,0
+Last 10 call details chahiye PDF me.,Neutral,,want_call_records,0
+"Jio ke network me call drop hota tha, Airtel me nahi.",Happy,Jio,voice_issues,0
+Mujhe abhi tak recharge ka confirmation SMS nahi mila.,Confused,,transaction_history,0
+DTH remote buttons kabhi kabhi work nahi karte.,Frustrated,,dth_remote,0
+Internet speed abhi stable chal rahi hai.,Happy,,internet_issues,0
+Star Gold aur Sony Max add karwana hai TV me.,Neutral,,add_remove_channels,0
+Plan change karna hai ₹719 se ₹839 wale me.,Neutral,,recharge_bestpacks,0
+Airtel ka app kaafi user friendly hai recharge ke liye.,Happy,,recharge_issues,0
+Call quality improve ho gaya hai after network update.,Happy,,voice_issues,0
+Mujhe channel pack upgrade karna hai HD channels ke liye.,Neutral,,add_remove_channels,0
+"Airtel se Vi me shift nahi karna, yahan service better hai.",Happy,VI,greetings,0
+Broadband shifting status check karna hai urgently.,Confused,,track_status,0
+"Recharge done, par calling abhi bhi block hai.",Confused,,voice_issues,0
+Customer care ne recharge issue turant solve kar diya.,Happy,,customer_care,0
+Regional language hata ke English select karni hai.,Confused,,change_language,0
+"Jio se switch kiya Airtel, aur ab koi issue nahi aa raha.",Happy,Jio,network_issues,0
+5G speed kaafi achha mil raha hai mere area me.,Happy,,5g_acquisition,0
+Star Sports aur Sony Six dono chahiye match ke liye.,Neutral,,add_remove_channels,0
+Plan validity extension ke liye kya recharge karna hoga?,Neutral,,data_account_validity,0
+Recharge ke baad internet turant activate ho gaya.,Happy,,recharge_issues,0
+"Remote response slow ho gaya hai, kya battery change karun?",Confused,,dth_remote,0
+Data pack ka reminder nahi aaya is baar.,Confused,,recharge_datapacks,0
+Shift hone ke baad technician ne same din install kar diya.,Happy,,shift,0
+Channel pack renew karwana hai same wala.,Neutral,,recharge_bestpacks,0
+Airtel ke plans Jio se better suit karte hain mujhe.,Happy,Jio,recharge_bestpacks,0
+"Network problem thi, lekin ab solve ho gayi hai.",Happy,,network_issues,0
+Monthly broadband bill auto-debit se pay karna hai.,Neutral,,transaction_history,0
+DTH remote pairing guide chahiye.,Confused,,dth_remote,0
+Recharge karne ke baad validity 28 din dikh rahi hai.,Neutral,,data_account_validity,0
+Broadband ka naya plan lena hai with better speed.,Neutral,,broadband_issues,0
+Remote ka back button work nahi kar raha.,Frustrated,,dth_remote,0
+"Airtel app me complaint register kar diya tha, resolved bhi ho gaya.",Happy,,track_status,0
+"TV channels me kuch glitch aa raha tha, ab thik hai.",Happy,,unable_to_view_channels,0
+Data limit khatam hone par speed slow ho jata hai.,Neutral,,internet_issues,0
+"5G phone hai, par Airtel sim se 5G dikh nahi raha.",Confused,,5g_acquisition,0
+"Recharge ke baad se calling me issue aa raha tha, lekin solve ho gaya.",Happy,,voice_issues,0
+Call history ke liye request karna hai 1 mahine ka.,Neutral,,want_call_records,0
+DTH ka monthly bill mujhe message nahi aata ab.,Confused,,transaction_history,0
+Channels list me Aaj Tak aur Zee News add karna hai.,Neutral,,add_remove_channels,0
+Airtel broadband fast response deta hai jab complaint karte hain.,Happy,,customer_care,0
+DTH remote me lagta hai alignment issue hai.,Confused,,dth_remote,0
+App me recharge history nahi dikh rahi.,Confused,,transaction_history,0
+Daily data usage check karna hai.,Neutral,,data_account_validity,0
+Airtel ne call karke technical issue explain kar diya.,Happy,,customer_care,0
+"Vi me kabhi response nahi milta tha, Airtel better hai.",Happy,VI,customer_care,0
+DTH me set top box update ka option nahi aaya.,Confused,,dth_remote,0
+Last recharge date aur pack details chahiye.,Neutral,,transaction_history,0
+Call quality evening time me best milta hai Airtel pe.,Happy,,voice_issues,0
+"Internet ka bill pay kar diya hai, confirmation pending hai.",Confused,,transaction_history,0
+Channels automatically remove ho ja rahe hain.,Frustrated,,add_remove_channels,0
+Technician visit ka status batayein.,Confused,,track_status,0
+Airtel broadband connection fast install ho gaya.,Happy,,broadband_issues,0
+Plan renewal ka reminder nahi mila is baar.,Confused,,recharge_issues,0
+App me complaint track ka section kaam nahi kar raha.,Confused,,track_status,0
+Data usage notification late milta hai.,Confused,,data_account_validity,0
+Set top box se TV connect nahi ho raha.,Frustrated,,dth_remote,0
+Airtel recharge offers timely update ho jate hain app me.,Happy,,recharge_bestpacks,0
+"Call drop issue last week tha, ab sahi ho gaya.",Happy,,voice_issues,0
+"Remote ke liye new batteries try ki, still not working.",Frustrated,,dth_remote,0
+Monthly pack renew karne ke liye best offer kya hai?,Neutral,,recharge_bestpacks,0
+Vi se port kiya to internet speed kaafi improve hui.,Happy,VI,internet_issues,0
+5G activation ke liye koi extra charge to nahi hai?,Neutral,,5g_acquisition,0
+Recharge history ka export chahiye email pe.,Neutral,,transaction_history,0
+Remote ka infrared kaam nahi karta kabhi kabhi.,Frustrated,,dth_remote,0
+"Call connect nahi ho raha tha, lekin ab ho raha hai.",Happy,,voice_issues,0
+"Airtel ke postpaid plan me Netflix free mil raha hai, kaafi acha laga.",Happy,,recharge_bestpacks,0
+DTH ka signal cloudy weather me bhi stable tha.,Happy,,unable_to_view_channels,0
+"Vi me baar baar port karne ka socha tha, but Airtel best hai.",Happy,VI,greetings,0
+App me complaint status easily track ho gaya.,Happy,,track_status,0
+"Airtel ka fibre installation same din ho gaya, kaafi smooth process tha.",Happy,,broadband_issues,0
+"Channel pack renew kar liya, ab sab thik se dikh raha hai.",Happy,,add_remove_channels,0
+Internet recharge ke saath OTT subscription bhi mil gaya.,Happy,,recharge_bestpacks,0
+"Remote ke buttons tight ho gaye hain, new remote chahiye.",Frustrated,,dth_remote,0
+Airtel ke offers Jio se zyada suit karte hain mere liye.,Happy,Jio,recharge_bestpacks,0
+Calling clarity ab kaafi improve ho gayi hai.,Happy,,voice_issues,0
+"Broadband ka usage data daily track karta hoon, kaafi helpful feature hai.",Happy,,data_account_validity,0
+Channel pack me Discovery Plus bhi chahiye.,Neutral,,add_remove_channels,0
+Sim upgrade ke baad 5G ka signal aana laga hai.,Happy,,5g_acquisition,0
+Recharge kar diya par confirmation SMS nahi aaya.,Confused,,transaction_history,0
+Airtel Black ka combination plan best lag raha hai.,Happy,,recharge_bestpacks,0
+"DTH me sound nahi aa raha, technician se contact kiya hai.",Confused,,dth_remote,0
+Broadband ke liye naya plan lena hai jisme speed zyada ho.,Neutral,,broadband_issues,0
+Airtel ke customer care ne problem same call me resolve ki.,Happy,,customer_care,0
+"Call mute ho raha tha, SIM nikal ke dobara lagaya, sahi ho gaya.",Happy,,voice_issues,0
+"Internet usage ka alert daily milta hai, helpful hota hai.",Happy,,data_account_validity,0
+Recharge karne ke baad se internet instantly chalu ho gaya.,Happy,,recharge_issues,0
+"Vi me support delay hota tha, Airtel fast hai.",Happy,VI,customer_care,0
+Broadband ka wiring kaam achhi tarah kiya technician ne.,Happy,,broadband_issues,0
+Airtel app ka UI clean aur easy to use hai.,Happy,,recharge_issues,0
+"Channel guide me shows ka schedule dikha raha hai, helpful hai.",Happy,,add_remove_channels,0
+Jio se shift karke Airtel me data speed me difference mila.,Happy,Jio,internet_issues,0
+Monthly bill email par regularly mil jata hai.,Happy,,transaction_history,0
+Channel auto update feature kaafi acha hai.,Happy,,add_remove_channels,0
+5G activation ke baad internet super fast ho gaya.,Happy,,5g_acquisition,0
+"Technician visit time par aaya tha, professional behavior tha.",Happy,,track_status,0
+Mobile me signal strength full aa raha hai.,Happy,,network_issues,0
+Remote ki battery change kiya aur ab sab thik hai.,Happy,,dth_remote,0
+"Broadband ke liye feedback dena hai, overall experience acha tha.",Happy,,customer_care,0
+Airtel me kabhi recharge issue nahi aaya.,Happy,,recharge_issues,0
+Call quality night time me bhi constant rehti hai.,Happy,,voice_issues,0
+Airtel se connected ho ke mujhe ab koi dikkat nahi hoti.,Happy,,greetings,0
+"VI me baar baar call drop hota tha, yahan stable hai.",Happy,VI,voice_issues,0
+"Set top box ke lights blink ho rahe the, reset se sahi ho gaya.",Happy,,dth_remote,0
+Channel language change karwana hai Hindi se English.,Neutral,,change_language,0
+"Data pack valid till next month, app me check kiya.",Neutral,,data_account_validity,0
+"Calling me echo aa raha tha, ab solve ho gaya.",Happy,,voice_issues,0
+Airtel thanks rewards se Amazon voucher mila.,Happy,,recharge_bestpacks,0
+App se recharge ka process kaafi fast hota hai.,Happy,,recharge_issues,0
+Broadband ka range poore ghar me aa raha hai.,Happy,,broadband_issues,0
+Customer support ka response time impressive tha.,Happy,,customer_care,0
+"OTT app activation SMS nahi mila, kindly resend.",Confused,,recharge_bestpacks,0
+Remote reset karke problem solve ho gaya.,Happy,,dth_remote,0
+"Calling ke waqt lag aa raha tha, ab thik chal raha hai.",Happy,,voice_issues,0
+Vi port karne ka plan tha par Airtel me sab kuch sorted hai.,Happy,VI,greetings,0
+Billing cycle ke dates update karni hai.,Neutral,,transaction_history,0
+"Internet disconnect ho raha tha, router restart karke solve hua.",Happy,,internet_issues,0
+New plan activate karne me koi issue nahi aaya.,Happy,,recharge_bestpacks,0
+Channel add request pe turant action hua.,Happy,,add_remove_channels,0
+Technician ne polite behavior dikhaya during visit.,Happy,,track_status,0
+Call record extract karna hai for 15 days.,Neutral,,want_call_records,0
+"Recharge ke time pe cashback mil gaya, acha laga.",Happy,,recharge_bestpacks,0
+"5G ka trial smooth tha, no buffering issues.",Happy,,5g_acquisition,0
+App ke through remote pairing steps easy mile.,Happy,,dth_remote,0
+Billing ka invoice PDF chahiye email pe.,Neutral,,transaction_history,0
+"Network kabhi bhi full nahi tha Jio me, Airtel me better hai.",Happy,Jio,network_issues,0
+Recharge complete hone ke baad data instantly chalu ho gaya.,Happy,,recharge_issues,0
+Airtel support se chat pe hi sab clear ho gaya.,Happy,,customer_care,0
+Remote voice control feature helpful hai.,Happy,,dth_remote,0
+"Mujhe Airtel ka network bahut hi bekar lag raha hai. Roz call drop hoti hai, aur net bhi slow hai. Soch raha hoon Jio try karun.",Frustrated,Jio,network_issues,1
+Kal se main kisi ko call nahi kar pa raha hoon. Voice bilkul nahi ja rahi hai. Itna ghatiya service kabhi nahi dekha.,Angry,,voice_issues,1
+"5G ka sim liya tha Airtel se, par abhi tak kaam nahi kar raha. Area 5G enabled bhi hai fir bhi net slow hai.",Confused,,5g_complaints,1
+"Internet use nahi ho raha hai bilkul bhi, videos load hi nahi hote. Mujhe lagta hai VI me switch karna sahi rahega.",Frustrated,VI,internet_issues,1
+"Airtel customer care se baat karne ke liye itna wait karwana padta hai, koi uthata hi nahi.",Angry,,customer_care,1
+"Mujhe apne number ke call records chahiye, lekin Airtel app me kuch bhi nahi dikh raha. Bahut dikkat ho rahi hai.",Confused,,want_call_records,1
+"Data loan ke liye baar baar try kar raha hoon, lekin success nahi ho raha. Doosra operator dekhna padega ab.",Frustrated,,data_loan,1
+"5G ke liye opt kiya tha, lekin service active hi nahi hui. Lagta hai Airtel ke 5G bas naam ke liye hai.",Angry,,5g_acquisition,1
+"Validity check karna chah raha hoon apne plan ka, app me kuch bhi clear nahi dikh raha.",Confused,,data_account_validity,1
+"Recharge kiya tha kal, lekin service activate nahi hui. Ab tak internet on nahi hua.",Angry,,recharge_issues,1
+"Airtel se language change karne ki koshish kar raha hoon, par option hi nahi mil raha.",Frustrated,,change_language,1
+"Mujhe naye recharge offers chahiye the, par Airtel ka chatbot kuch samjha hi nahi raha.",Confused,,recharge_bestpacks,1
+"Data pack ke liye message bheja tha, koi response nahi aaya. Frustrated ho gaya hoon.",Frustrated,,recharge_datapacks,1
+"Last recharge kab hua tha wo dekhna tha, par Airtel app crash ho ja raha hai.",Confused,,transaction_history,1
+Broadband 2 din se kaam nahi kar raha. Complaint karne ke baad bhi koi solution nahi.,Angry,,broadband_issues,1
+Main ghar shift kar raha hoon aur Airtel DTH ka transfer nahi ho pa raha. Itni slow process hai.,Frustrated,,shift,1
+"TV me Star Plus channel band ho gaya hai, customer care ko call karne ke baad bhi kuch nahi hua.",Angry,,unable_to_view_channels,1
+Airtel me Telugu channels ka pack activate nahi ho raha. Bahut pareshaan ho gaya hoon.,Frustrated,,add_remove_channels,1
+"Naya DTH connection chahiye, Airtel ke executives kabhi time pe nahi aate.",Angry,,dth_connection_required,1
+Remote kaam nahi kar raha Airtel DTH ka. Replacement ke liye 3 din se follow up kar raha hoon.,Frustrated,,dth_remote,1
+Network aur internet dono hi kharab hain. Dono ek saath kaam nahi karte.,Frustrated,,network_issues,1
+Airtel service pe itna gussa aa raha hai ki abhi turant switch karne ka mann hai.,Angry,,intent_not_supported,1
+"Complaint file ki thi 3 din pehle, abhi tak status nahi mila.",Confused,,track_status,1
+"Jio me mere dost ka net mast chal raha hai, Airtel me to kuch bhi nahi chal raha.",Frustrated,Jio,internet_issues,1
+Call karte waqt awaaz aati hi nahi. Mujhe lagta hai VI me shift karna sahi hoga.,Angry,VI,voice_issues,1
+"Network issue roz ka ho gaya hai Airtel me, kuch bhi kaam nahi karta. Ab Jio lena padega.",Angry,Jio,network_issues,1
+5G sim liya tha but net slow hai aur disconnect ho jata hai. Area bhi enabled hai fir bhi issue hai.,Confused,,5g_complaints,1
+Har baar recharge ke baad services chalu hone me 2 din lagte hain. Itna wait kaun kare.,Frustrated,,recharge_issues,1
+Airtel ka customer care line kabhi connect nahi hota. Dusre operator me switch karna padega.,Angry,,customer_care,1
+Mera broadband last 3 din se dead hai. Complaint ki but koi aaya hi nahi check karne.,Angry,,broadband_issues,1
+App me call records dekhna chah raha tha par kuch bhi dikh nahi raha. Bahut confusion hai.,Confused,,want_call_records,1
+Data loan ka option show to hota hai but kaam nahi karta. Bar bar try kiya.,Frustrated,,data_loan,1
+Validity check karne gaya tha aur app ne error de diya. Simple info bhi nahi milti.,Confused,,data_account_validity,1
+"Voice call karte waqt bahut echo hoti hai, sunayi nahi deta. Kaafi problem ho gayi hai.",Frustrated,,voice_issues,1
+Data recharge karne ke baad bhi net nahi chalu hua. Frustrated ho gaya hoon.,Angry,,recharge_datapacks,1
+Language change karna chahta hoon but Airtel app me option hi nahi mil raha.,Confused,,change_language,1
+DTH ke remote kaam nahi kar raha. Request kiya 2 din pehle par abhi tak response nahi.,Frustrated,,dth_remote,1
+Call drop itna zyada ho gaya hai ki baat puri nahi ho pati. VI ka network better hai shayad.,Angry,VI,voice_issues,1
+New DTH connection chahiye tha but Airtel ke agents ka response hi nahi aa raha.,Frustrated,,dth_connection_required,1
+"Channels dikh nahi rahe TV pe, code error aata hai. Airtel DTH bilkul unreliable hai.",Frustrated,,unable_to_view_channels,1
+"Recharge ka status pata nahi chala, paisa katega aur service nahi milti.",Confused,,transaction_history,1
+Complaint register ki thi par koi track status dikh nahi raha. Frustrating experience.,Frustrated,,track_status,1
+"Home shift kar raha hoon, DTH aur broadband ka shifting option hi nahi mil raha Airtel me.",Frustrated,,shift,1
+"Star Plus add karna tha DTH me, 3 din se try kar raha hoon, kuch hota hi nahi.",Angry,,add_remove_channels,1
+"Airtel app slow hai, best recharge offers dhoondhna impossible ho gaya hai.",Confused,,recharge_bestpacks,1
+Mere friend ka Jio ka net 5G me mast chal raha hai. Airtel bas naam ka 5G hai.,Frustrated,Jio,5g_complaints,1
+"Voice aur net dono ek saath kaam nahi karte, ab to dusri company dekhni padegi.",Angry,,network_issues,1
+"Last recharge fail ho gaya, paisa kat gaya. Airtel se pareshan ho chuka hoon.",Frustrated,,recharge_issues,1
+"Mujhe lagta hai Airtel se better BSNL ho gaya hai, kam se kam reliable hai.",Neutral,BSNL,intent_not_supported,1
+"Jio me shift kar raha hoon, Airtel ne sirf promise kiya tha 5G ka, delivery zero.",Angry,Jio,5g_acquisition,1
+Kabhi bhi koi agent call nahi karta help ke liye. Chatbot sab gol gol ghoomata hai.,Frustrated,,customer_care,1
+"Language change option app me hai par kaam nahi karta, aur customer care kuch nahi karta.",Angry,,change_language,1
+"Data loan ki request pending hai 4 din se, urgent tha, ab to use bhi nahi kar pa raha.",Frustrated,,data_loan,1
+"Mere recharge ke baad bhi net 0kbps speed dikhata hai, kya faayda aise service ka.",Frustrated,,internet_issues,1
+Jio me mera bhai ab shift ho gaya aur unka net superfast hai. Main bhi switch karunga.,Angry,Jio,internet_issues,1
+Mujhe apna last recharge dekhna tha par Airtel me record nahi mil raha.,Confused,,transaction_history,1
+5G coverage map ke hisaab se area enabled hai lekin Airtel ka net slow hi hai.,Frustrated,,5g_complaints,1
+Call connect hi nahi hoti jab urgent kaam ho. Mujhe dusre operator me jaana padega.,Angry,,voice_issues,1
+App se kuch bhi karna mushkil ho gaya hai. Simple recharge bhi fail ho jaata hai.,Frustrated,,recharge_issues,1
+"Broadband speed 50 Mbps ka plan liya, lekin 5 Mbps bhi nahi milta.",Angry,,broadband_issues,1
+DTH ke naye channel add nahi ho rahe. Support se baat karo to bas complaint number de dete hain.,Frustrated,,add_remove_channels,1
+"DTH ke channels gayab ho gaye hain, code error dikh raha hai roz.",Angry,,unable_to_view_channels,1
+Mere plan ki validity abhi tak extend nahi hui recharge ke baad bhi.,Confused,,data_account_validity,1
+"5G sim chalu karwaya par phone me kaam nahi kar raha, kya faayda?",Frustrated,,5g_acquisition,1
+Remote change ke liye bola tha lekin abhi tak kuch response nahi mila.,Frustrated,,dth_remote,1
+"Voice aur internet dono hi issue create kar rahe hain, ab to gussa aa gaya hai.",Angry,,network_issues,1
+"Mujhe complaint ka status check karna tha, lekin koi info nahi mil rahi Airtel se.",Confused,,track_status,1
+"Recharge offer dikh nahi raha, aur customer care help nahi kar raha.",Angry,,recharge_bestpacks,1
+Call record chahiye tha lekin Airtel ne deny kar diya without reason.,Angry,,want_call_records,1
+New connection ke liye form bhar diya par Airtel walo ka response hi nahi aata.,Frustrated,,dth_connection_required,1
+"Shift request diya par Airtel walo ne process nahi kiya, bahut hi lazy service hai.",Frustrated,,shift,1
+"Video call karna mushkil ho gaya hai is net pe, ab to seriously VI soch raha hoon.",Angry,VI,internet_issues,1
+DTH ke Star Sports channel band ho gaya hai bina bataye. Kya service hai ye?,Frustrated,,unable_to_view_channels,1
+"Mujhe lagta hai Airtel ki service pe bharosa nahi raha, isiliye switch best option hai.",Neutral,,intent_not_supported,1
+"Pehle Airtel better tha, ab net aur call dono hi unreliable ho gaye hain.",Frustrated,,network_issues,1
+Har baar recharge karne ke baad service bandh ho jati hai. Thak gaya hoon main.,Angry,,recharge_issues,1
+Mujhe 5G ka promise diya gaya tha lekin aaj tak 4G bhi properly nahi chalta.,Frustrated,,5g_complaints,1
+Broadband speed itni slow hai ki basic browsing bhi nahi ho pata.,Angry,,broadband_issues,1
+"App me recharge history dikh hi nahi rahi, kaise track karoon?",Confused,,transaction_history,1
+"Jio ka plan same price me zyada data deta hai, shift kar raha hoon.",Neutral,Jio,recharge_bestpacks,1
+"Complaint ki thi par aaj tak koi revert nahi aaya, bahut bekaar support hai.",Frustrated,,customer_care,1
+"Shift hone ke baad connection transfer nahi hua, Airtel team unreachable hai.",Angry,,shift,1
+Net speed 5G ka naam leke sirf 3G jaisa chal raha hai.,Angry,,5g_complaints,1
+"Call karte hi awaz cut ho jati hai, kaafi serious problem ho gaya hai.",Frustrated,,voice_issues,1
+Call records chahiye for official purpose but Airtel ne provide karne se mana kar diya.,Angry,,want_call_records,1
+"DTH pe Star Plus missing hai, har baar alag reason dete hain.",Frustrated,,unable_to_view_channels,1
+Customer care ne galat recharge suggest kiya aur ab paisa bhi gaya aur kaam bhi nahi hua.,Angry,,recharge_bestpacks,1
+"Jio ka broadband zyada reliable hai, Airtel ka to roj disconnect hota hai.",Neutral,Jio,broadband_issues,1
+DTH remote kharab ho gaya hai aur replacement ke liye koi help nahi mil rahi.,Frustrated,,dth_remote,1
+"Plan validity check nahi kar pa raha hoon, app crash ho jaata hai baar baar.",Confused,,data_account_validity,1
+Data loan lene gaya tha par error dikhata hai Airtel app me.,Frustrated,,data_loan,1
+"Voice aur net dono hi fail ho rahe hain, frustration badhta ja raha hai.",Angry,,network_issues,1
+Complaint ka reference number diya gaya lekin koi tracking possible nahi.,Confused,,track_status,1
+"Dusri SIM me VI ka network perfect hai, Airtel me sirf problems.",Neutral,VI,network_issues,1
+"Airtel store pe gaya tha SIM change karne, lekin staff ne help hi nahi ki.",Angry,,customer_care,1
+Har mahine channel band ho jaata hai bina kisi notice ke.,Frustrated,,unable_to_view_channels,1
+"Mujhe 5G ka speed chahiye tha, Airtel me bas naam ka 5G hai.",Frustrated,,5g_acquisition,1
+"Call quality kharab hai, bahar se bhi kuch sunai nahi deta.",Frustrated,,voice_issues,1
+Airtel Thanks app itni buggy hai ki kuch bhi kaam nahi karta timely.,Confused,,recharge_bestpacks,1
+"Home shifting ke baad bhi connection restore nahi hua, 5 din ho gaye.",Frustrated,,shift,1
+"Complaint karne ke baad bhi service bandh padhi hai, koi follow-up nahi.",Frustrated,,customer_care,1
+"Jio me data aur calling smooth chalti hai, Airtel me kuch bhi reliable nahi.",Neutral,Jio,internet_issues,1
+"Remote se volume kaam nahi kar raha, aur Airtel wale keh rahe hain wait karo.",Frustrated,,dth_remote,1
+"Plan ka recharge kiya par app ne show hi nahi kiya, firse karna pada.",Confused,,recharge_issues,1
+Validity extend hone ka time ho gaya lekin number blocked dikh raha hai.,Frustrated,,data_account_validity,1
+"DTH ke naye channel add nahi ho rahe, har baar error dikhta hai.",Angry,,add_remove_channels,1
+"Broadband ke liye complaint ki thi, lekin koi technician nahi aaya.",Frustrated,,broadband_issues,1
+"Airtel ka net use karte hi phone garam ho jata hai, kya issue hai ye?",Confused,,internet_issues,1
+"Call drop kaafi time se ho raha hai, official kaam ka problem ho raha hai.",Angry,,voice_issues,1
+Jio me speed bhi better hai aur service bhi responsive. Airtel fail hai.,Neutral,Jio,5g_complaints,1
+Har recharge ke baad kuch na kuch problem ho jata hai.,Frustrated,,recharge_issues,1
+Data loan dena bandh kar diya Airtel ne bina notice ke.,Frustrated,,data_loan,1
+"Call record chahiye court ke liye, Airtel support ignore kar raha hai.",Angry,,want_call_records,1
+Tracking system itna poor hai ki complaint status ka pata hi nahi chalta.,Frustrated,,track_status,1
+"Mujhe lagta hai ki Airtel ka app sirf dikhawa hai, real service nahi milti.",Frustrated,,customer_care,1
+"Shift request diya 7 din pehle, ab tak koi action nahi hua.",Angry,,shift,1
+"TV channels ka list hi galat hai app me, aur live help nahi milti.",Confused,,add_remove_channels,1
+Har recharge ke baad data limit kam dikhata hai app me.,Confused,,recharge_datapacks,1
+"Data speed subah se 100kbps pe atka hai, kaise kaam karein?",Angry,,internet_issues,1
+"Remote ka signal nahi aa raha TV pe, aur replacement available nahi hai.",Frustrated,,dth_remote,1
+"App login hi nahi ho raha, error aata hai baar baar.",Confused,,recharge_bestpacks,1
+Star Sports channel missing hai aur complaint ke bawajood kuch nahi hua.,Frustrated,,unable_to_view_channels,1
+"Jio ke 5G network me koi dikkat nahi, Airtel me bas complaints hain.",Neutral,Jio,5g_complaints,1
+"Airtel ka recharge ka process overcomplicated hai, simple nahi hai.",Frustrated,,recharge_bestpacks,1
+Complaint register karne ke liye 3 baar call karna padta hai.,Angry,,customer_care,1
+Har baar data slow ho jata hai jab zarurat hoti hai.,Frustrated,,internet_issues,1
+"Jio ke network me call easily connect ho jata hai, Airtel me nahi.",Neutral,Jio,voice_issues,1
+SIM port karne ke baad bhi 4G properly kaam nahi kar raha.,Angry,,5g_acquisition,1
+"Mujhe bill samajh nahi aa raha, extra charge laga diya gaya hai.",Confused,,recharge_issues,1
+Airtel thanks app crash ho jata hai recharge karte waqt.,Frustrated,,recharge_bestpacks,1
+Complaint file ki thi par koi response nahi aaya 10 din se.,Angry,,customer_care,1
+Internet ka speed 1 Mbps se upar hi nahi ja raha.,Frustrated,,internet_issues,1
+Har baar naya recharge karne par plan change ho jata hai bina bataaye.,Confused,,recharge_bestpacks,1
+Broadband ka wire cut ho gaya hai aur koi repair karne nahi aaya.,Angry,,broadband_issues,1
+DTH ke channels gayab ho jaate hain bina kisi reason ke.,Confused,,unable_to_view_channels,1
+"Remote kaam nahi kar raha, replacement ka order bhi cancel ho gaya.",Frustrated,,dth_remote,1
+App me complaint ka status hi update nahi ho raha.,Confused,,track_status,1
+VI ka 4G speed Airtel se kaafi better hai is area me.,Neutral,VI,network_issues,1
+"Call drops har 5 minute me ho rahe hain, kaam mushkil ho gaya hai.",Angry,,voice_issues,1
+Recharge karne ke baad bhi outgoing call block dikhata hai.,Confused,,recharge_issues,1
+Call recording chahiye thi but Airtel ne bola provide nahi karenge.,Angry,,want_call_records,1
+Jio me same plan me double data mil raha hai.,Neutral,Jio,recharge_bestpacks,1
+Service request raise kiya aur technician ka call aaya hi nahi.,Frustrated,,customer_care,1
+Plan me channels ka mention tha lekin TV pe show nahi ho rahe.,Confused,,add_remove_channels,1
+Har baar online recharge me transaction fail hoti hai.,Frustrated,,recharge_issues,1
+Data loan ka option app me dikh nahi raha.,Confused,,data_loan,1
+"Broadband plan activate nahi ho raha, 3 baar call kar chuka hoon.",Angry,,broadband_issues,1
+Voice quality itni bekar hai ki baat hi clear nahi hoti.,Angry,,voice_issues,1
+Mujhe customer support ka attitude bilkul pasand nahi aaya.,Angry,,customer_care,1
+"Jio ke service agents helpful hote hain, Airtel wale sirf wait karwate hain.",Neutral,Jio,customer_care,1
+"Shift hone ke baad connection setup nahi hua, 1 week ho gaya.",Frustrated,,shift,1
+"Validity check kar raha tha, but number invalid bol raha hai.",Confused,,data_account_validity,1
+"Technician ne aakar sirf cable check kiya aur chala gaya, problem wahi ki wahi hai.",Frustrated,,broadband_issues,1
+DTH me regional channels missing hain jo plan me mention the.,Frustrated,,add_remove_channels,1
+Recharge history app me show nahi ho rahi.,Confused,,transaction_history,1
+Remote change request diya par ab tak courier nahi aaya.,Frustrated,,dth_remote,1
+Internet slow hone ki wajah se online exam miss ho gaya.,Angry,,internet_issues,1
+Star Sports channel block ho gaya bina kisi notice ke.,Frustrated,,unable_to_view_channels,1
+Mujhe har baar plan expire hone se pehle message nahi milta.,Confused,,data_account_validity,1
+"Incoming calls nahi aa rahe, urgent kaam pending hai.",Angry,,voice_issues,1
+Billing cycle ka date galat update ho gaya hai.,Confused,,recharge_issues,1
+Technician appointment cancel ho gaya bina reason.,Frustrated,,customer_care,1
+Remote ke liye complaint raise ki thi lekin status stuck hai.,Confused,,dth_remote,1
+Broadband ke liye new plan chahiye tha but Airtel team ne suggest nahi kiya.,Frustrated,,recharge_bestpacks,1
+Airtel ke app me data usage ka section accurate nahi dikhata.,Confused,,recharge_datapacks,1
+Recharge karte hi calling band ho gaya.,Frustrated,,recharge_issues,1
+Internet chalu hota hai 2 ghante ke liye fir band ho jata hai.,Angry,,internet_issues,1
+"Customer care se baat hi nahi ho pati, line busy rehti hai.",Frustrated,,customer_care,1
+Complaint status check karna mushkil ho gaya hai.,Confused,,track_status,1
+Jio ke DTH me channel clarity zyada hai Airtel ke comparison me.,Neutral,Jio,unable_to_view_channels,1
+SIM shift karne me 4 din lag gaye aur still activation pending hai.,Frustrated,,shift,1
+"Call ka audio distort ho raha hai, meeting miss ho gayi.",Angry,,voice_issues,1
+"Transaction history purani dikh rahi hai, latest recharge nahi dikh raha.",Confused,,transaction_history,1
+Data pack select kiya tha lekin activation nahi hua.,Frustrated,,recharge_datapacks,1
+"Remote auto switch off ho jata hai TV ka, complaint fail ho gaya.",Frustrated,,dth_remote,1
+Mujhe 5G chahiye tha lekin abhi tak access nahi mila.,Frustrated,,5g_acquisition,1
+Recharge kiya but 5G nahi chalu hua.,Confused,,5g_complaints,1
+Broadband ke liye naye router ka wait karte karte 7 din ho gaye.,Frustrated,,broadband_issues,1
+Recharge karne ke baad bhi 1 GB data kam dikh raha hai.,Confused,,recharge_datapacks,1
+"Call recording court case ke liye chahiye thi, par Airtel ne deny kar diya.",Angry,,want_call_records,1
+"Jio ke call connect instantly hote hain, Airtel me fail ho jaate hain.",Neutral,Jio,voice_issues,1
+Complaint number mil gaya par koi follow-up nahi ho raha.,Frustrated,,customer_care,1
+Technician visit ka confirmation aaya tha lekin koi aaya nahi.,Frustrated,,broadband_issues,1
+Plan ke saath jo bonus data tha woh activate hi nahi hua.,Confused,,recharge_datapacks,1
+Data loan lene gaya tha app me error aa gaya.,Confused,,data_loan,1
+Call drops itne hote hain ki baat complete hi nahi hoti.,Angry,,voice_issues,1
+"Airtel broadband ka uptime sirf 50% hai, kaise kaam karein?",Angry,,broadband_issues,1
+App se complaint file karte waqt error aata hai.,Confused,,track_status,1
+"TV pe mute hota hai automatically, remote issue hai but help nahi mil rahi.",Frustrated,,dth_remote,1
+Customer care representatives trained nahi lagte.,Frustrated,,customer_care,1
+Mujhe incoming call receive nahi ho raha after recharge.,Angry,,recharge_issues,1
+Channels DTH me bar bar change ho jaate hain.,Frustrated,,unable_to_view_channels,1
+"Plan validity show kar raha hai 28 din ka, recharge 30 din ka tha.",Confused,,data_account_validity,1
+Broadband shift karne me Airtel team ne 5 din waste kiye.,Frustrated,,shift,1
+Har baar network busy batata hai jab urgent call karna hota hai.,Angry,,voice_issues,1
+"Recharge time par nahi lagta, 3 baar try kar chuka hoon.",Frustrated,,recharge_issues,1
+"Airtel broadband slow hai, work from home affect ho raha hai.",Frustrated,,broadband_issues,1
+Call cut ho jata hai jab data on hota hai.,Confused,,voice_issues,1
+App se complaint register nahi ho rahi hai.,Confused,,track_status,1
+Porting request reject ho gaya bina reason.,Frustrated,,shift,1
+Har baar balance kat jaata hai bina kisi activity ke.,Angry,,recharge_issues,1
+Jio me same plan me zyada data milta hai.,Neutral,Jio,recharge_bestpacks,1
+Mujhe incoming call nahi mil rahe last 2 din se.,Frustrated,,voice_issues,1
+Data bahut slow hai jab se recharge kiya hai.,Frustrated,,internet_issues,1
+Customer care call attend nahi karta timely.,Angry,,customer_care,1
+Internet disconnect hota rehta hai har kuch ghanto me.,Angry,,internet_issues,1
+Channel select kiya tha par activate nahi hua.,Frustrated,,add_remove_channels,1
+Call waiting option kaam nahi karta.,Confused,,voice_issues,1
+Recharge ke baad balance zero dikh raha hai.,Confused,,recharge_issues,1
+Broadband se office ka kaam delay ho gaya.,Angry,,broadband_issues,1
+5G ka option hai but speed 3G se bhi slow hai.,Frustrated,,5g_complaints,1
+Data expire ho gaya bina use kiye.,Confused,,data_account_validity,1
+App me bill ka amount galat dikh raha hai.,Confused,,recharge_issues,1
+Remote order cancel ho gaya bina bataaye.,Frustrated,,dth_remote,1
+Service request raise kiya tha par koi update nahi mila.,Frustrated,,customer_care,1
+Channel list aur TV pe dikh raha content match nahi karte.,Confused,,unable_to_view_channels,1
+Technician ne bola issue solve ho gaya par problem same hai.,Frustrated,,broadband_issues,1
+Airtel ki sim lagate hi phone heat hone lagta hai.,Confused,,hardware,1
+Recharge detail ka SMS nahi aata ab.,Confused,,transaction_history,1
+App me recharge history purani show ho rahi hai.,Confused,,transaction_history,1
+"Call clarity bahut poor hai, aawaz cut hoti hai.",Angry,,voice_issues,1
+4G recharge kiya tha par network 2G dikhata hai.,Frustrated,,internet_issues,1
+Customer care call disconnect kar dete hain mid-conversation.,Angry,,customer_care,1
+Mujhe data loan chahiye par app me option nahi dikh raha.,Confused,,data_loan,1
+"Jio me kabhi bhi call drop nahi hota, Airtel me har waqt hota hai.",Neutral,Jio,voice_issues,1
+5G phone hone ke bawajood 5G connect nahi ho raha.,Confused,,5g_acquisition,1
+Call divert off kar diya phir bhi divert ho raha hai.,Confused,,voice_issues,1
+Mujhe balance ka refund chahiye recharge fail hone par.,Angry,,recharge_issues,1
+Har baar complaint daalne par naya complaint number milta hai.,Confused,,track_status,1
+Channel unlock karne ke liye call karna padta hai baar baar.,Frustrated,,add_remove_channels,1
+Number block ho gaya bina kisi reason ke.,Confused,,data_account_validity,1
+Porting process me delay ho raha hai unnecessarily.,Frustrated,,shift,1
+"DTH ke remote me volume kaam nahi karta, replace bhi nahi ho raha.",Frustrated,,dth_remote,1
+Technician aata hi nahi jab visit book karte ho.,Angry,,customer_care,1
+Data plan activate karne ke baad bhi speed nahi badhi.,Frustrated,,recharge_datapacks,1
+Airtel ke recharge rate badh gaye bina notice ke.,Angry,,recharge_bestpacks,1
+Channel pack change kiya but naye channels add nahi hue.,Frustrated,,add_remove_channels,1
+Har baar complaint repeat karni padti hai.,Angry,,customer_care,1
+"Call records chahiye court ke liye, Airtel mana kar raha hai.",Angry,,want_call_records,1
+Bill me extra charge add ho gaya bina kisi usage ke.,Confused,,recharge_issues,1
+Recharge history me galat date dikh rahi hai.,Confused,,transaction_history,1
+Network issue ki wajah se OTP nahi aa raha timely.,Angry,,internet_issues,1
+Internet ke bina smart TV kuch bhi stream nahi kar pa raha.,Angry,,broadband_issues,1
+DTH ke kuch channels mute rehte hain.,Confused,,unable_to_view_channels,1
+Recharge karte hi number off ho gaya.,Angry,,recharge_issues,1
+Har baar call karne par lagta hai ki aawaz double aa rahi hai.,Confused,,voice_issues,1
+Technician ne bola router change karna hoga but stock nahi diya.,Frustrated,,broadband_issues,1
+Airtel me WhatsApp call connect hi nahi hoti sahi se.,Frustrated,,internet_issues,1
+Balance deduct ho gaya bina recharge confirm hone ke.,Angry,,recharge_issues,1
+Voice call quality itni kharab hai ki samajh nahi aata.,Angry,,voice_issues,1
+Billing error baar baar ho raha hai.,Frustrated,,recharge_issues,1
+App crash hota hai jab bhi plan change karta hoon.,Frustrated,,recharge_bestpacks,1
+Voice call karte waqt lag aata hai.,Frustrated,,voice_issues,1
+Data use nahi kiya fir bhi balance kat gaya.,Confused,,recharge_datapacks,1
+Channels automatically remove ho jaate hain.,Confused,,add_remove_channels,1
+Broadband installation ke liye 5 baar visit liya par abhi tak nahi hua.,Angry,,broadband_issues,1
+"Complaint status me likha solved, lekin problem same hai.",Angry,,track_status,1
+Remote request ke baad koi follow-up nahi aaya.,Frustrated,,dth_remote,1
+"Number pe SMS nahi aa rahe, kaafi problems ho rahi hain.",Angry,,voice_issues,1
+Har recharge pe kuch na kuch dikkat aati hai.,Frustrated,,recharge_issues,1
+Technician ne bola ki wire change hoga but 3 din se kuch nahi hua.,Frustrated,,broadband_issues,1
+Airtel ke response time bahut slow ho gaye hain.,Angry,,customer_care,1
+Har baar recharge ke baad validity galat dikhata hai.,Confused,,data_account_validity,1
+Call details history access karni thi par option hi nahi hai.,Confused,,want_call_records,1
+Data expire hone ki notification nahi aayi.,Confused,,data_account_validity,1
+Complaint ke baad bhi problem unresolved hai.,Angry,,track_status,1
+"Jio ke broadband me kabhi interruption nahi hota, Airtel me hota hai.",Neutral,Jio,broadband_issues,1
+Daily data expire ho jata hai subah 9 baje hi.,Confused,,recharge_datapacks,1
+Incoming call block ho raha hai bina wajah.,Frustrated,,voice_issues,1
+Recharge ke baad bhi calling nahi ho rahi.,Confused,,recharge_issues,1
+"Customer care bas ticket raise karte hain, kuch solve nahi karte.",Angry,,customer_care,1
+Remote change request accept nahi karte unless pay extra.,Angry,,dth_remote,1
+Plan ka price bar bar badal raha hai app me.,Confused,,recharge_bestpacks,1
+Online recharge fail ho gaya par paisa deduct ho gaya.,Angry,,recharge_issues,1
+Channel dikh raha hai subscription me par TV me nahi.,Frustrated,,unable_to_view_channels,1
+Shift ke baad broadband reconnect nahi hua.,Frustrated,,shift,1
+Jio se Airtel shift kiya par regret ho raha hai.,Neutral,Jio,shift,1
+Data itna slow hai ki normal browsing bhi nahi ho pa rahi.,Frustrated,,internet_issues,1
+App se payment kiya but recharge apply nahi hua.,Confused,,recharge_issues,1
+Voice call pe background noise bahut aata hai.,Angry,,voice_issues,1
+"Jio ka speed Airtel se better hai, same area me.",Neutral,Jio,internet_issues,1
+TV ke channels baar baar missing ho jaate hain.,Frustrated,,unable_to_view_channels,1
+Router baar baar disconnect ho raha hai.,Frustrated,,broadband_issues,1
+Call drop itni frequently hoti hai ki baat hi nahi ho pati.,Angry,,voice_issues,1
+Recharge karne ke baad bhi calling ka option disable dikha raha.,Confused,,recharge_issues,1
+Balance auto deduct ho raha hai bina kisi usage ke.,Angry,,recharge_issues,1
+Shift hone ke baad broadband activate nahi hua.,Frustrated,,shift,1
+DTH channels ke liye alag se charge lag raha bina info ke.,Confused,,recharge_bestpacks,1
+Har complaint ke baad same automated message aata hai.,Angry,,customer_care,1
+Complaint close kar dete hain bina solution diye.,Angry,,track_status,1
+"Technician bola aaj aayega, lekin 3 din ho gaye.",Frustrated,,customer_care,1
+TV remote kaam nahi kar raha aur replacement nahi mil raha.,Frustrated,,dth_remote,1
+Internet ka signal roz raat ko chala jaata hai.,Frustrated,,internet_issues,1
+Recharge plan change kar diya bina mere consent ke.,Angry,,recharge_bestpacks,1
+Har baar naye number se call aata hai verification ke liye.,Confused,,customer_care,1
+"Broadband installation ke liye paisa le liya, service nahi diya.",Angry,,broadband_issues,1
+Call recording chahiye par Airtel dene ko ready nahi hai.,Angry,,want_call_records,1
+Recharge confirmation SMS nahi aata ab.,Confused,,transaction_history,1
+Data pack ka expiry date galat show kar raha hai.,Confused,,data_account_validity,1
+Call karte waqt samne wale ki awaaz nahi aati.,Frustrated,,voice_issues,1
+Har recharge ke baad koi na koi issue hota hi hai.,Angry,,recharge_issues,1
+Channel dekhte dekhte TV screen black ho jaata hai.,Confused,,unable_to_view_channels,1
+Technician ne bola issue cable ka hai par replace nahi kar raha.,Frustrated,,broadband_issues,1
+App khud hi logout kar deta hai recharge ke time.,Confused,,recharge_issues,1
+Complaint register karne ka process bahut tedious hai.,Frustrated,,customer_care,1
+"Shift request diya tha 7 din pehle, ab tak kuch nahi hua.",Frustrated,,shift,1
+Calling ke time pe network bilkul chala jaata hai.,Angry,,voice_issues,1
+Jio me recharge rates kam hain aur speed bhi better hai.,Neutral,Jio,recharge_bestpacks,1
+Customer care ke agent rude behavior dikhate hain.,Angry,,customer_care,1
+Data loan lene ka option app me visible hi nahi hai.,Confused,,data_loan,1
+Channel pack activate nahi ho raha recharge ke baad bhi.,Confused,,add_remove_channels,1
+Har call me echo aata hai.,Confused,,voice_issues,1
+Broadband ka promised speed nahi mil raha.,Frustrated,,broadband_issues,1
+Complaint ke baad ek week tak koi response nahi aata.,Angry,,customer_care,1
+Same recharge karne pe alag validity mil rahi hai.,Confused,,recharge_bestpacks,1
+Internet chalu hai par koi website nahi khul rahi.,Frustrated,,internet_issues,1
+SIM change karne ke baad se data nahi chal raha.,Confused,,internet_issues,1
+DTH remote ka button stuck ho gaya hai.,Frustrated,,dth_remote,1
+Recharge ka receipt nahi milta app se.,Confused,,transaction_history,1
+Har recharge me kuch deduction extra dikhata hai.,Confused,,recharge_issues,1
+App ke notifications late milte hain.,Confused,,customer_care,1
+Voice call pe beech me noise aa jaata hai.,Angry,,voice_issues,1
+Daily data 1GB hai lekin 500MB ke baad slow ho jaata hai.,Frustrated,,recharge_datapacks,1
+Call automatically hold me chala jaata hai.,Confused,,voice_issues,1
+Customer care se baat karne me bahut wait karna padta hai.,Angry,,customer_care,1
+Broadband ka modem garam ho jaata hai continuously.,Confused,,broadband_issues,1
+5G ke liye recharge kiya but abhi tak 4G hi show ho raha.,Frustrated,,5g_acquisition,1
+Har recharge ke baad kuch apps block ho jaate hain.,Confused,,recharge_datapacks,1
+Shift request approve ho gaya par technician aaya hi nahi.,Frustrated,,shift,1
+Call history delete ho gaya bina reason.,Confused,,want_call_records,1
+Voice mail auto activate ho gaya bina meri permission.,Confused,,voice_issues,1
+Mujhe incoming nahi aa raha par outgoing ho raha hai.,Frustrated,,voice_issues,1
+Recharge karte hi plan expire dikhane laga.,Confused,,recharge_issues,1
+App me complaint section open hi nahi ho raha.,Confused,,customer_care,1
+"Channel list update nahi hoti, purani hi dikhata hai.",Confused,,unable_to_view_channels,1
+Airtel store par jaane ke baad bhi issue solve nahi hua.,Angry,,customer_care,1
+Data use kiya bina 90% usage show kar raha hai.,Confused,,recharge_datapacks,1
+Technician ko baar baar call karna padta hai follow-up ke liye.,Frustrated,,customer_care,1
+Remote ke kuch buttons kaam nahi kar rahe 1 week ke andar hi.,Frustrated,,dth_remote,1
+Voice plan me data auto activate ho gaya.,Confused,,recharge_bestpacks,1
+Same area me Jio ke users ka signal strong hai.,Neutral,Jio,internet_issues,1
+Broadband ka bill double amount dikhata hai.,Angry,,recharge_issues,1
+Shift ke baad sim band ho gaya.,Frustrated,,shift,1
+Remote replacement ka paisa maang rahe hain warranty ke baad.,Angry,,dth_remote,1
+"Plan activate kiya tha 28 days ka, lekin 20 din me hi expire ho gaya.",Confused,,recharge_bestpacks,1
+Technician ne bola wiring issue hai par support dene ko tayyar nahi.,Frustrated,,broadband_issues,1
