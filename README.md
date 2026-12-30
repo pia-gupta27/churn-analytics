@@ -2,7 +2,7 @@
 ### Architecture Diagram
 <img width="385" height="335" alt="image" src="https://github.com/user-attachments/assets/7befac23-190d-4067-a48e-c8ac88e1f60f" />
 
-### Fflow chart
+### Flow chart
 <img width="219" height="395" alt="image" src="https://github.com/user-attachments/assets/7aecc774-1c38-4a8d-8aec-ab41cdb7463b" />
 
 
